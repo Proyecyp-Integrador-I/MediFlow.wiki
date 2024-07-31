@@ -30,6 +30,16 @@ It's been quite challenging to come up with new ideas for the project requiremen
 - **What have you planned for this week?**  
 Collaborate with the team to create our Product Vision Board, which will provide us with a clear overview of what our product should be.
 
+## Sara Zuluaga
+- **What work did I complete last week?**  
+Since it was our first week, I didn't do much work. But helped establish the specific idea of the project. 
+
+- **Are you facing any problem or issues?**  
+Having a lot of ideas within the group made it challenging to center on a specific idea. 
+
+- **What have you planned for this week?**  
+Work on the product vision board in, mainly, the business goals and product
+
 
 # Weekly Report - Week 2
 
@@ -51,4 +61,14 @@ I assisted in upgrading of the Product Vision Board, I also defined some require
 My main issue has been locating the necessary resources through Interactiva Virtual EAFIT. for me is also challenging define the priorization of the requirements.
 
 - **What have you planned for this week?**  
-I will assist the team with requirement prioritization, work on refining the Product Vision Board by adding more requirements, and collaborate with Mateo to develop the Domain Model. My primary task for this week is to focus on the Domain Model and make the necessary updates to the GitHub Wiki. 
+I will assist the team with requirement prioritization, work on refining the Product Vision Board by adding more requirements, and collaborate with Mateo to develop the Domain Model. My primary task for this week is to focus on the Domain Model and make the necessary updates to the GitHub Wiki.
+
+## Sara Zuluaga
+- **What work did I complete last week?**  
+I worked on the requirements and prioritization of them. Also, do the complete requirements with the necessary template.  
+
+- **Are you facing any problem or issues?**  
+The prioritization has been more challenging than expected and finding times to meet with the team has been hard due to the different schedules. 
+
+- **What have you planned for this week?**  
+I will help perfect the product vision board and finish prioritizing the requirements. 
