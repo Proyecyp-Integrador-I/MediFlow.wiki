@@ -19,3 +19,15 @@ Gathering ideas for requirements for our project has proven quite challenging fo
 
 - **What have you planned for this week?**<br>
 Create with the rest of my team our Product Vision Board, which will give us a general idea of what our product should be.
+
+# Weekly Report - Week 2
+
+## Mateo Pineda:
+- **What work did I complete last week?**<br>
+I helped with the creation of the Product Vision Board.
+
+- **Are you facing any problem or issues?**<br>
+Getting more ideas to complete the 20 requirements is still an issue for me, but I think we came up with great requirements that will help us build our product.
+
+- **What have you planned for this week?**<br>
+I will healp my team with requirement prioritization; work in some corrections of the Product Vision Board (adding more requirements), and I will create the Domain Model with Juan Jose as well.
