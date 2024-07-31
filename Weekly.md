@@ -38,7 +38,17 @@ Since it was our first week, I didn't do much work. But helped establish the spe
 Having a lot of ideas within the group made it challenging to center on a specific idea. 
 
 - **What have you planned for this week?**  
-Work on the product vision board in, mainly, the business goals and product
+Work on the product vision board in, mainly, the business goals and product.
+
+## Esteban Alvarez:
+- **What work did I complete last week?**<br>
+I worked together with my teammates on defining a general vision for what we wanted to accomplish. We planned ahead on how we were going to organize ourselves effectively. 
+
+- **Are you facing any problem or issues?**<br>
+Defining what is important or not has proven difficult, especially estimating how much time and effort is needed. Coordination with the other team members has proved to be a problem due to the difference in schedules.
+
+- **What have you planned for this week?**<br>
+Finish the product vision board as well as working on deepening my knowledge of the necessities and business rules of the intended user.
 
 
 # Weekly Report - Week 2
@@ -51,7 +61,7 @@ I helped with the creation of the Product Vision Board.
 Getting more ideas to complete the 20 requirements is still an issue for me, but I think we came up with great requirements that will help us build our product.
 
 - **What have you planned for this week?**<br>
-I will healp my team with requirement prioritization; work in some corrections of the Product Vision Board (adding more requirements), and I will create the Domain Model with Juan Jose as well.
+I will help my team with requirement prioritization; work in some corrections of the Product Vision Board (adding more requirements), and I will create the Domain Model with Juan Jose as well.
 
 ## Juan José Jara Calle:
 - **What work did I complete last week?**  
@@ -72,3 +82,13 @@ The prioritization has been more challenging than expected and finding times to 
 
 - **What have you planned for this week?**  
 I will help perfect the product vision board and finish prioritizing the requirements. 
+
+## Esteban Alvarez:
+- **What work did I complete last week?**<br>
+I helped finish the Product Vision Board as well as understanding better what was needed by the user.
+
+- **Are you facing any problem or issues?**<br>
+Making sure the requirements fulfill the necessary characteristics as set out in the guidelines has proven more difficult than expected. Deciding wether a requirement has more priority over another has also proved difficult, even when using the methodologies for prioritizing.
+
+- **What have you planned for this week?**<br>
+I helped out in the prioritization of requirements as well as the formalization of the requirements into the stipulated format.
