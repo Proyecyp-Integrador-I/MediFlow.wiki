@@ -20,6 +20,17 @@ Gathering ideas for requirements for our project has proven quite challenging fo
 - **What have you planned for this week?**<br>
 Create with the rest of my team our Product Vision Board, which will give us a general idea of what our product should be.
 
+## Juan José Jara Calle:
+- **What work did I complete last week?**  
+I spent time establishing the main idea of the project and defining its objectives.
+
+- **Are you facing any problem or issues?**  
+It's been quite challenging to come up with new ideas for the project requirements. Finding innovative ideas to implement has been tough.
+
+- **What have you planned for this week?**  
+Collaborate with the team to create our Product Vision Board, which will provide us with a clear overview of what our product should be.
+
+
 # Weekly Report - Week 2
 
 ## Mateo Pineda:
@@ -31,3 +42,13 @@ Getting more ideas to complete the 20 requirements is still an issue for me, but
 
 - **What have you planned for this week?**<br>
 I will healp my team with requirement prioritization; work in some corrections of the Product Vision Board (adding more requirements), and I will create the Domain Model with Juan Jose as well.
+
+## Juan José Jara Calle:
+- **What work did I complete last week?**  
+I assisted in upgrading of the Product Vision Board, I also defined some requirements for the project and the priorization for each.
+
+- **Are you facing any problem or issues?**  
+My main issue has been locating the necessary resources through Interactiva Virtual EAFIT. for me is also challenging define the priorization of the requirements.
+
+- **What have you planned for this week?**  
+I will assist the team with requirement prioritization, work on refining the Product Vision Board by adding more requirements, and collaborate with Mateo to develop the Domain Model. My primary task for this week is to focus on the Domain Model and make the necessary updates to the GitHub Wiki. 
