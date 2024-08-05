@@ -6,6 +6,8 @@ In the case of the list classifications, the positions were averaged, so that wh
 
 In the case of MoSCoW, if there was unanimous consent, the ranking was set, if there were discrepancies, they were discussed and an agreement was reached.
 
+Finally, based on the complete rankings, we defined what sprint each feature would be added in.
+
 ## Final Rankings
 First sheet contains final rankings, second sheet contains the process explained above.
 
