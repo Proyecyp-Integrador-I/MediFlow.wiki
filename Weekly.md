@@ -92,3 +92,5 @@ Making sure the requirements fulfill the necessary characteristics as set out in
 
 - **What have you planned for this week?**<br>
 I helped out in the prioritization of requirements as well as the formalization of the requirements into the stipulated format.
+
+# Weekly Report - Week 3 (05/8/2024)
