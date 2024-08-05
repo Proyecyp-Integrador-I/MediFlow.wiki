@@ -1,4 +1,4 @@
-# Weekly Report - Week 1
+# Weekly Report - Week 1 (31/7/2024)
 
 ## Overview
 During the first week, we focused on the initial stages of our project development. Our activities included:
@@ -51,7 +51,7 @@ Defining what is important or not has proven difficult, especially estimating ho
 Finish the product vision board as well as working on deepening my knowledge of the necessities and business rules of the intended user.
 
 
-# Weekly Report - Week 2
+# Weekly Report - Week 2 (31/7/2024)
 
 ## Mateo Pineda:
 - **What work did I complete last week?**<br>
