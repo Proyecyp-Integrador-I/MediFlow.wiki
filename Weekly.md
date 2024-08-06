@@ -94,3 +94,13 @@ Making sure the requirements fulfill the necessary characteristics as set out in
 I helped out in the prioritization of requirements as well as the formalization of the requirements into the stipulated format.
 
 # Weekly Report - Week 3 (05/8/2024)
+
+## Mateo Pineda:
+- **What work did I complete last week?**<br>
+I helped with the creation of the Domain Model, brainstorming for requirements and their prioritization.
+
+- **Are you facing any problem or issues?**<br>
+We have some issues regarding coherence between requirements and Domain Model. We are working to solve this issue, as well as making the Model more extensive to reflect the data we want to store.
+
+- **What have you planned for this week?**<br>
+This week I will make the correction from the previous week regarding the Domain Model. I will begin working on the Deliverable 1.
