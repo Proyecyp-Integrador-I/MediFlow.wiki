@@ -10,7 +10,7 @@ During the first week, we focused on the initial stages of our project developme
 2. **Vision Meeting**:
    - Held a meeting to develop and align on the product vision.
 
-## Mateo Pineda:
+## Mateo Pineda
 - **What work did I complete last week?**<br>
 Since it is our first week, I haven't done any work yet.
 
@@ -53,7 +53,7 @@ Finish the product vision board as well as working on deepening my knowledge of 
 
 # Weekly Report - Week 2 (31/7/2024)
 
-## Mateo Pineda:
+## Mateo Pineda
 - **What work did I complete last week?**<br>
 I helped with the creation of the Product Vision Board.
 
@@ -95,7 +95,7 @@ I helped out in the prioritization of requirements as well as the formalization 
 
 # Weekly Report - Week 3 (05/8/2024)
 
-## Mateo Pineda:
+## Mateo Pineda
 - **What work did I complete last week?**<br>
 I helped with the creation of the Domain Model, brainstorming for requirements and their prioritization.
 
