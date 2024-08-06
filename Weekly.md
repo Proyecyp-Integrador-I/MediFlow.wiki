@@ -104,3 +104,14 @@ We have some issues regarding coherence between requirements and Domain Model. W
 
 - **What have you planned for this week?**<br>
 This week I will make the correction from the previous week regarding the Domain Model. I will begin working on the Deliverable 1.
+
+
+## Juan José Jara Calle
+- **What work did I complete last week?**
+I assisted in developing the Domain Model, collaborating with the team and Mateo Pineda, and participated in brainstorming sessions to identify and prioritize requirements.
+
+- **Are you facing any problem or issues?**
+We are encountering challenges with ensuring consistency between the requirements and the Domain Model. Efforts are underway to address these issues and to expand the model to accurately represent the data we plan to store.
+
+- **What have you planned for this week?**
+This week, I will address the corrections needed for the Domain Model from last week's feedback. Additionally, I will begin work on Deliverable 1.
