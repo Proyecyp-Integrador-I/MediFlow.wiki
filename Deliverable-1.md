@@ -12,9 +12,9 @@
 
 ### 1.3.3 User Characteristics
 
-* Ophthalmologist: is the user that will interact the most with the system. Is a person with high education level (graduate education). They have a lot of experience with the exams that are going to be analyzed. May require a short learning curve to use the system, but it should be easy enough to help this user with their daily tasks. No particular disabilities are expected from this type of user.
+* **Ophthalmologist:** is the user that will interact the most with the system. Is a person with high educational level (graduate education). They have a lot of experience with the exams that are going to be analyzed. May require a short learning curve to use the system, but it should be easy enough to help this user with their daily tasks. No particular disabilities are expected from this type of user.
 
-* Admin user:
+* **Admin user:** may be an ophthalmologist as well or someone from the Clinic's administrative staff. Usually will be a person with a high educational level (bachelor's degree or above). Should have a good experience using administrative technologies. May or may not have experience analyzing the exams, but should know the basics (e.g. what is it for, who may need this exam, etc.). No particular disabilities are expected from this type of user.
 
 ### 1.3.4 Limitations
 
