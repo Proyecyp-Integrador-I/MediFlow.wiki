@@ -29,6 +29,12 @@
 ## 3.2 Functions
 
 ## 3.3 Usability Requirements
+1.	Every feature that the user can carry out must be accessible in a maximum of five clicks after login
+2.	The system must be easy to learn, so that more than 80% of users can figure out how to use it without outside help
+3.	The system must be resilient to error, forcing users to confirm on all actions that will cause permanent change.
+4.	The system must rank as a better way to analyze Optical Coherence Tomographies than alternatives for more than 70% of ophthalmologists surveyed
+5.	The system must enable ophthalmologists to increase the number of exams they are able to analyze per time period by 20%
+
 
 ## 3.4 Performance Requirements
 
