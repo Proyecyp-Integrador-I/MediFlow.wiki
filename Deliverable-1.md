@@ -57,3 +57,9 @@
 5. The database must comply with the 3rd normal form, to prevent redundancy in the data, and ensure integrity. All data must be retained for the time period specified by Colombian law.
 
 ## 3.6 Design Constraints
+
+1. The MediFlow system shall conform to all Colombian regulations on medical personal data handling.
+
+2. The MediFlow system must receive exams on PDF format, and create the analyzed exam document using the design determined by the clinic.
+
+3. The MediFlow system must work with the data and limitations of the examination apparatus to generate automated conclusions. If the system connects to the examination apparatus, it is limited by the manufacturers on the data it can obtain.  
