@@ -20,25 +20,25 @@
 
 **a) Regulatory policies:** in case our software requires approval from INVIMA it must comply with Resolution 2003 of 2014, which establishes guidelines for medical devices approval, including medical software. The ISO 13485 regulation is an international norm for quality assurance of medical devices. There are also some more general regulations that are not specific for medical devices, but our software might need to comply too, such as Law 9 of 1979 and Decree 4725 of 2005.
 
-b) Hardware limitations (e.g., signal timing requirements);
+**b) Hardware limitations:** the user needs a device that can connect to the internet (since the product is a web page), keyboard and mouse to navigate and interact with the web page.
 
-c) Interfaces to other applications;
+**c) Interfaces to other applications:** the system may need to communicate with other devices (such as the examination device and the Clinic's server). No graphical interface is needed for this since it should be performed on the back end.
 
-d) Parallel operation;
+**d) Parallel operation:** the system may need to be usable by many users at the same time, thus concurrency may be a limitation on the server in which the web page is stored.
 
-e) Audit functions;
+**e) Audit functions:** the system may need to audit critical data to perform the data analytics requirements, specially patient information data and the exam data.
 
-g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);
+**f) Control functions:** the admin user should be able to control other users and data stored in the database.
 
-h) Quality requirements (e.g., reliability);
+**g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK):** our system will need a handshake protocol (HTTPS) to communicate with the database. It may need other protocols in case of connection with the Clinic's server or with other medical devices.
 
-i) Criticality of the application;
+**h) Quality requirements:** the system must be secure, because it deals with sensitive data of patients. It must be reliable, to ensure no delays in medical attention. It should be available during the working hours of the ophthalmologists.
 
-j) Safety and security considerations;
+**i) Criticality of the application:** the application will save time to the implied parties but it should not be critical for the ophthalmologists work. In case of failure of the system there should be a contingent plan to carry out the exams' assessments.
 
-k) Physical/mental considerations.
+**j) Safety and security considerations:** patients' sensitive data should be protected and be safely stored. The system should ensure adequate protocols for data handling (e.g. hashing and salting confidential data).
 
-f) Control functions;
+**k) Physical/mental considerations:** the user should be able to physically/mentally use a computer and navigate the web.
 
 ## 1.4 Definitions
 
