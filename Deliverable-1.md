@@ -44,6 +44,6 @@
 5.	The failure rate for exam analysis in the MediFlow system must be less than 10%.
 6.	The system should be available 95% of the times it is needed.
 
-## 3.5 local Database Requirements
+## 3.5 Logical Database Requirements
 
 ## 3.6 Design Constraints
