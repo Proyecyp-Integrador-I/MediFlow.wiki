@@ -18,6 +18,28 @@
 
 ### 1.3.4 Limitations
 
+**a) Regulatory policies: **in case our software requires approval from INVIMA it must comply with Resolution 2003 of 2014, which establishes guidelines for medical devices approval, including medical software. The ISO 13485 regulation is an international norm for quality assurance of medical devices. There are also some more general regulations that are not specific for medical devices, but our software might need to comply too, such as Law 9 of 1979 and Decree 4725 of 2005.<br>
+
+b) Hardware limitations (e.g., signal timing requirements);
+
+c) Interfaces to other applications;
+
+d) Parallel operation;
+
+e) Audit functions;
+
+g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK);
+
+h) Quality requirements (e.g., reliability);
+
+i) Criticality of the application;
+
+j) Safety and security considerations;
+
+k) Physical/mental considerations.
+
+f) Control functions;
+
 ## 1.4 Definitions
 
 # 2. References
