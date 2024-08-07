@@ -37,6 +37,12 @@
 
 
 ## 3.4 Performance Requirements
+1.	The MediFlow system must be able to carry out all features that require processing (creation of PDF file, sending emails, etc) in under 5 seconds
+2.	The MediFlow system must be able to carry out all features relating to the user interface (navigation,loading the next exam, etc) in a way that is fluid and fast (less than 1.5 seconds after a click).
+3.	The MediFlow system must be able to concurrently handle usage by 50 ophtalmologists with 100 exams per user.
+4.	The MedifFlow system must appropriately encrypt all sensitive data stored in the database, such as names, passwords, id numbers, etc.
+5.	The failure rate for exam analysis in the MediFlow system must be less than 10%.
+6.	The system should be available 95% of the times it is needed.
 
 ## 3.5 local Database Requirements
 
