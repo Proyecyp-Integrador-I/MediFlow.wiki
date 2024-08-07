@@ -46,4 +46,14 @@
 
 ## 3.5 Logical Database Requirements
 
+1. The database should store information on the ophthalmologist, including id, name, email, hashed password and medical license, to be used for authentication purposes, and to determine the exams assigned to the ophthalmologist. The ophtalmologist id will be the primary key.
+
+2. The database should store information on the patient, including id, first name, last name, email,  phone number, gender, date of birth, age, address, and health insurance data. This information shall be used to enable the analysis of the user´s exams. The patient id will be the primary key.
+
+3. The database should include information on the different clinics where examinations take place, storing the name, address, and phone number. Each ophthalmologist should be related to one or more clinics where they work. The name and address shall be the primary keys.
+
+4. The database should contain information on the exam data, such as exam id, date, a file with the exam results, and a file with the analyzed exam.  The exam should be related both to the patient it belongs to, and the doctor that is in charge of analyzing it. The exam id will be the primary key.
+
+5. The database must comply with the 3rd normal form, to prevent redundancy in the data, and ensure integrity. All data must be retained for the time period specified by Colombian law.
+
 ## 3.6 Design Constraints
