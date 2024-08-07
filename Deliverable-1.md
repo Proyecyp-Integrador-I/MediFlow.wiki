@@ -8,7 +8,7 @@
 
 ### 1.3.1 Product Perspective
 
-## 1.3.2 Product Functions
+### 1.3.2 Product Functions
 
 ### 1.3.3 User Characteristics
 
