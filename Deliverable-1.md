@@ -30,7 +30,7 @@
 
 **f) Control functions:** the admin user should be able to control other users and data stored in the database.
 
-**g) Signal handshake protocols (e.g., XON-XOFF, ACK-NACK):** our system will need a handshake protocol (HTTPS) to communicate with the database. It may need other protocols in case of connection with the Clinic's server or with other medical devices.
+**g) Signal handshake protocols:** our system will need a handshake protocol (HTTPS) to communicate with the database. It may need other protocols in case of connection with the Clinic's server or with other medical devices.
 
 **h) Quality requirements:** the system must be secure, because it deals with sensitive data of patients. It must be reliable, to ensure no delays in medical attention. It should be available during the working hours of the ophthalmologists.
 
