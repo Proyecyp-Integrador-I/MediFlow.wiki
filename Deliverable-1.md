@@ -28,9 +28,33 @@ The purpose of MediFlow is to streamline the process by which ophthalmologists r
 ## 1.3 Product Overview
 
 ### 1.3.1 Product Perspective
+MediFlow is an integral part of a larger healthcare system aimed at improving the efficiency and accuracy of medical diagnostics. As a component within this system, it interacts with various other subsystems and software applications to ensure smooth and effective operation.
 
+**a) System interfaces:**  
+MediFlow interfaces with existing electronic health record (EHR) systems, allowing seamless data exchange between the tomographic exam results and patient medical histories.
+
+**b) User interfaces:**  
+The software will feature a user-friendly web interface tailored for ophthalmologists, with intuitive navigation, customizable dashboards, and detailed data visualization tools.
+
+**c) Hardware interfaces:**  
+MediFlow is compatible with standard medical imaging devices, particularly those used in ophthalmology. It will interface directly with tomographic machines to extract and process data.
+
+**d) Software interfaces:**  
+The software integrates with medical databases, image processing software, and other diagnostic tools, ensuring that all necessary data can be accessed and utilized within the MediFlow platform.
+
+**e) Communications interfaces:**  
+MediFlow supports secure communication protocols for transmitting sensitive medical data between the software, medical devices, and other healthcare systems.
+
+**f) Memory:**  
+The software is designed to operate efficiently within the memory constraints of modern server environments, ensuring quick access to large datasets typical of medical imaging.
+
+**g) Operations:**  
+MediFlow will be deployed in clinical environments with high reliability and uptime requirements. It will include features for routine maintenance, data backup, and recovery.
+
+**h) Site adaptation requirements:**  
+The software will be adaptable to different clinical settings, allowing customization based on the specific needs of each clinic or hospital, including language preferences, data formats, and integration with local healthcare systems.
 ### 1.3.2 Product Functions
-
+MediFlow's primary functions include data extraction from tomographic machines, integration with patient records, analysis and visualization of exam data, and secure sharing of results with other healthcare professionals. The software is designed to support decision-making in ophthalmology by providing a comprehensive toolset for managing and interpreting tomographic exam results.
 ### 1.3.3 User Characteristics
 
 * **Ophthalmologist:** is the user that will interact the most with the system. Is a person with high educational level (graduate education). They have a lot of experience with the exams that are going to be analyzed. May require a short learning curve to use the system, but it should be easy enough to help this user with their daily tasks. No particular disabilities are expected from this type of user.
