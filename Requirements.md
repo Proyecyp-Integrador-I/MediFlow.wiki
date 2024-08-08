@@ -8,37 +8,37 @@
 
 * **R-4**: The MediFlow system shall send an email of each analyzed exam to the patient within 10 seconds of receiving confirmation from the user.
 
-5.	The MediFlow System shall protect with a password all emails that are sent to the patient, conforming to Colombian regulations on personal medical data.
+* **R-5**: The MediFlow System shall protect with a password all emails that are sent to the patient, conforming to Colombian regulations on personal medical data.
 
-6.	The MediFlow system should store user information, analyzed exams and operation logs in a database with appropriate encryption.
+* **R-6**: The MediFlow system should store user information, analyzed exams and operation logs in a database with appropriate encryption.
 
-7.	the MediFlow system must allow the users to upload medical exams in PDF or image format to be read by the doctor, in the time and effort expected of a traditional file upload (three steps).
+* **R-7**: the MediFlow system must allow the users to upload medical exams in PDF or image format to be read by the doctor, in the time and effort expected of a traditional file upload (three steps).
 
-8.	The MediFlow System should support user authentication that differentiates between roles and has appropriate encryption.
+* **R-8**: The MediFlow System should support user authentication that differentiates between roles and has appropriate encryption.
 
-9.	The MediFlow system should support an admin user role that can create and delete new users
+* **R-9**:	The MediFlow system should support an admin user role that can create and delete new users
 
-10.	The MediFlow system shall provide the user with the ability to add patients to the examination list
+* **R-10**: The MediFlow system shall provide the user with the ability to add patients to the examination list
 
-11.	The MediFlow System could allow the user to download files in a PDF or docx format to be saved and sent or modified. With a message indicating the task was completed successfully
+* **R-11**  The MediFlow System could allow the user to download files in a PDF or docx format to be saved and sent or modified. With a message indicating the task was completed successfully
 
-12.	The MediFlow System shall store usage analytics in a database with adequate encryption
+* **R-12**: The MediFlow System shall store usage analytics in a database with adequate encryption
 
-13.	The MediFlow System should display usage analytics in the interface in an organized and intuitive manner that clearly show all relevant information at a glance.
+* **R-13**:	The MediFlow System should display usage analytics in the interface in an organized and intuitive manner that clearly show all relevant information at a glance.
 
-14.	The MediFlow System could connect the clinic's server so that it has more direct access to the exams and processes that are done there. 
+* **R-14**:	The MediFlow System could connect the clinic's server so that it has more direct access to the exams and processes that are done there. 
 
-15.	The MediFlow System should have an intuitive interface to allow easy use for the users containing all necessary features needed within 5 button presses. 
+* **R-15**:	The MediFlow System should have an intuitive interface to allow easy use for the users containing all necessary features needed within 5 button presses. 
 
-16.	The MediFlow System won't connect to the examination device that is used for this specific exam (OCT) due to the difficulty in accessing that information
+* **R-16**:	The MediFlow System won't connect to the examination device that is used for this specific exam (OCT) due to the difficulty in accessing that information
 
-17.	The MediFlow System could display exam transcription in a intuitive format to be checked by the doctor and sent to the patient with all the correct information and interpretation of the exam
+* **R-17**:	The MediFlow System could display exam transcription in a intuitive format to be checked by the doctor and sent to the patient with all the correct information and interpretation of the exam
 
-18.	The MediFlow System could carry out OCR (Optical Character Recognition) on a PDF file to allow the exam to be transcripted with all the correct information and interpretation of the exam
+* **R-18**:	The MediFlow System could carry out OCR (Optical Character Recognition) on a PDF file to allow the exam to be transcripted with all the correct information and interpretation of the exam
 
-19.	The MediFlow System could store labeled data on exams to train an artificial intelligence system ensuring the data is relevant and correct.
+* **R-19**:	The MediFlow System could store labeled data on exams to train an artificial intelligence system ensuring the data is relevant and correct.
 
-20.	The MediFlow System won't automatically analyze exams with AI to an high accuracy. (It is not likely due to the difficulty of this and the extent of the project.)
+* **R-20**:	The MediFlow System won't automatically analyze exams with AI to an high accuracy. (It is not likely due to the difficulty of this and the extent of the project.)
 
 ## Structured Requirement Template
 
