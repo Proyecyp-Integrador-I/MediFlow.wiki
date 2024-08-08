@@ -42,6 +42,16 @@
 
 ## 1.4 Definitions
 
+* **Ophthalmology:** a branch of medical science dealing with the structure, functions, and diseases of the eye.
+
+* **Optical Coherence Tomography (OCT):** a non-invasive imaging test. It uses light waves to take cross-section pictures of the retina. It allows to see each of the retina’s distinctive layers. This allows the ophthalmologist to map and measure their thickness.
+
+* **Clinic:** a facility (as of a hospital) for diagnosis and treatment of outpatients.
+
+* **Outpatient:** a patient who is not hospitalized overnight but who visits a hospital, clinic, or associated facility for diagnosis or treatment.
+
+* 
+
 # 2. References
 
 # 3. Specific Requirements
