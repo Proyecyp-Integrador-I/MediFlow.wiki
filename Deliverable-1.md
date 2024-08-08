@@ -54,6 +54,15 @@
 
 # 2. References
 
+Our software seeks to save time to ophthalmologist and patients, making a rather manual process more automatic. This will make the process of analyzing and sending OCT results to patients quicker and more organic, allowing to increase the productivity of the clinic as well.
+Resources used to write this deliverable include:
+* https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%202003%20de%202014.pdf
+* https://www.minsalud.gov.co/Normatividad_Nuevo/LEY%200009%20DE%201979.pdf
+* https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/Decreto-4725-de-2005.pdf
+* https://www.icontec.org/eval_conformidad/certificacion-iso-13485-sistema-de-gestion-de-calidad-dispositivos-medicos/
+* https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
+* https://www.merriam-webster.com/
+
 # 3. Specific Requirements
 
 ## 3.1 External Interfaces
