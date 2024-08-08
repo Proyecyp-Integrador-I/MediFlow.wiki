@@ -44,7 +44,7 @@
 
 * **Ophthalmology:** a branch of medical science dealing with the structure, functions, and diseases of the eye.
 
-* **Optical Coherence Tomography (OCT):** a non-invasive imaging test. It uses light waves to take cross-section pictures of the retina. It allows to see each of the retina’s distinctive layers. This allows the ophthalmologist to map and measure their thickness.
+* **Optical Coherence Tomography (OCT):** A non-invasive imaging test. It uses light waves to take cross-section pictures of the eye. It is able to show the retina’s, optic nerve and other parts of the eye´s distinctive layers. This allows the ophthalmologist to map and measure their thickness, and detect irregularities.
 
 * **Clinic:** a facility (as of a hospital) for diagnosis and treatment of outpatients.
 
