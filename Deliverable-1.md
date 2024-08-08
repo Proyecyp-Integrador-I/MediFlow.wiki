@@ -50,7 +50,7 @@
 
 * **Outpatient:** a patient who is not hospitalized overnight but who visits a hospital, clinic, or associated facility for diagnosis or treatment.
 
-* 
+* **Interface:** the place at which independent and often unrelated systems meet and act on or communicate with each other.
 
 # 2. References
 
