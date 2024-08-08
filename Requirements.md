@@ -1,6 +1,6 @@
 ## Requirement list
 
-1.  After the Ophthalmologist logs in, the MediFlow system shall display medical exams  that have not been analyzed, in a high quality image format. (R-1)
+R-1: After the Ophthalmologist logs in, the MediFlow system shall display medical exams  that have not been analyzed, in a high quality image format.
 
 2. After the Ophthalmologist logs in, the MediFlow system shall provide a data field on exams  that have not been analyzed to allow the doctor to write observations. The data field should contain all the features expected of a text editor, such as bold, underline, etc.
 
