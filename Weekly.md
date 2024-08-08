@@ -119,12 +119,12 @@ This week, I will address the corrections needed for the Domain Model from last 
 ## Esteban Alvarez Zuluaga
 - **What work did I complete last week?**<br>
 
-I assisted in developing the Domain Model, collaborating with the team and Mateo Pineda, and participated in brainstorming sessions to identify and prioritize requirements.
+I helped correcting some issues with the requirements, to ensure they were up to the standards required. I started working on the first deliverable, specifically working on non-functional requirements.
 
 - **Are you facing any problem or issues?**<br>
 
-We are encountering challenges with ensuring consistency between the requirements and the Domain Model. Efforts are underway to address these issues and to expand the model to accurately represent the data we plan to store.
+It was difficult ensuring the requirements fulfilled the template. A lot of thought was put into it to make sure it was valid. The same ca be said of non functional requirements.
 
 - **What have you planned for this week?**<br>
 
-This week, I will address the corrections needed for the Domain Model from last week's feedback. Additionally, I will begin work on Deliverable 1.
+I have planned to work on the first deliverable, as well as implementing some of the requirements in the codebase.
