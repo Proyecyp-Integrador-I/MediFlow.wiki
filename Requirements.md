@@ -1,13 +1,12 @@
 ## Requirement list
 
-* **R-1**: 
-After the Ophthalmologist logs in, the MediFlow system shall display medical exams  that have not been analyzed, in a high quality image format.
+* **R-1**: After the Ophthalmologist logs in, the MediFlow system shall display medical exams  that have not been analyzed, in a high quality image format.
 
-2. After the Ophthalmologist logs in, the MediFlow system shall provide a data field on exams  that have not been analyzed to allow the doctor to write observations. The data field should contain all the features expected of a text editor, such as bold, underline, etc.
+* **R-2**: After the Ophthalmologist logs in, the MediFlow system shall provide a data field on exams  that have not been analyzed to allow the doctor to write observations. The data field should contain all the features expected of a text editor, such as bold, underline, etc.
 
-3.	The MediFlow system shall create a PDF file of every analyzed exam, containing both the exam and the doctor´s analysis. The PDF must be created in less than 2 seconds and conform to the design guidelines set out by the client.
+* **R-3**: The MediFlow system shall create a PDF file of every analyzed exam, containing both the exam and the doctor´s analysis. The PDF must be created in less than 2 seconds and conform to the design guidelines set out by the client.
 
-4.	The MediFlow system shall send an email of each analyzed exam to the patient within 10 seconds of receiving confirmation from the user.
+* **R-4**: The MediFlow system shall send an email of each analyzed exam to the patient within 10 seconds of receiving confirmation from the user.
 
 5.	The MediFlow System shall protect with a password all emails that are sent to the patient, conforming to Colombian regulations on personal medical data.
 
