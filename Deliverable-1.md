@@ -99,7 +99,7 @@ Resources used to write this deliverable include:
 
 ## 3.6 Design Constraints
 
-1. The MediFlow system shall conform to all Colombian regulations on medical personal data handling.
+1. The MediFlow system shall conform to all Colombian regulations on medical personal data handling such as the Resolution 2003 of 2014, ISO 13485 and others such as the Law 9 of 1979 and Decree 4725 of 2005.
 
 2. The MediFlow system must receive exams on PDF format, and create the analyzed exam document using the design determined by the clinic.
 
