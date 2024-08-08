@@ -56,10 +56,10 @@
 
 Our software seeks to save time to ophthalmologist and patients, making a rather manual process more automatic. This will make the process of analyzing and sending OCT results to patients quicker and more organic, allowing to increase the productivity of the clinic as well.
 Resources used to write this deliverable include:
-*Ministerio de Salud y Protección Social. (2014). Resolución 2003 de 2014. Retrieved from https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%202003%20de%202014.pdf
+* Ministerio de Salud y Protección Social. (2014). Resolución 2003 de 2014. Retrieved from https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%202003%20de%202014.pdf
 Congreso de Colombia. (1979). Ley 9 de 1979. Retrieved from https://www.minsalud.gov.co/Normatividad_Nuevo/LEY%200009%20DE%201979.pdf
-*Ministerio de Salud y Protección Social. (2005). Decreto 4725 de 2005. Retrieved from https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/Decreto-4725-de-2005.pdf
-*ICONTEC. (n.d.). Certificación ISO 13485: Sistema de gestión de calidad dispositivos médicos. Retrieved from https://www.icontec.org/eval_conformidad/certificacion-iso-13485-sistema-de-gestion-de-calidad-dispositivos-medicos/
+* Ministerio de Salud y Protección Social. (2005). Decreto 4725 de 2005. Retrieved from https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/Decreto-4725-de-2005.pdf
+* ICONTEC. (n.d.). Certificación ISO 13485: Sistema de gestión de calidad dispositivos médicos. Retrieved from https://www.icontec.org/eval_conformidad/certificacion-iso-13485-sistema-de-gestion-de-calidad-dispositivos-medicos/
 * Turbert, D. (2023, 04-27) What Is Optical Coherence Tomography?. American Academy of Ophthalmology.
 https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 * Merriam-Webster. (n.d.). Merriam-Webster dictionary. Retrieved from https://www.merriam-webster.com/
