@@ -42,4 +42,4 @@
 
 ## Structured Requirement Template
 
-https://eafit-my.sharepoint.com/:x:/r/personal/ealvarezz_eafit_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BC44FCD3B-596D-4187-8B59-A47E28C97073%7D&file=Requirement%20Template%20MediFlow.xlsx&action=default&mobileredirect=true&DefaultItemOpen=1&login_hint=ealvarezz%40eafit.edu.co&ct=1722438441175&wdOrigin=OFFICECOM-WEB.MAIN.REC&cid=dfdebdeb-8393-41fe-ad7b-92cfe2f1154b&wdPreviousSessionSrc=HarmonyWeb&wdPreviousSession=53455137-839e-4ea8-a0ac-e9209b86122e
+https://eafit-my.sharepoint.com/:x:/g/personal/ealvarezz_eafit_edu_co/ETvNT8RtWYdBi1mkfijJcHMBl2VzrsE90e_pmdYNvgYENg?e=gvZLee
