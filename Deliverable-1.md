@@ -89,11 +89,21 @@ MediFlow's primary functions include data extraction from tomographic machines, 
 
 * **Ophthalmology:** a branch of medical science dealing with the structure, functions, and diseases of the eye.
 
+* **Ophthalmologist:** a physician who specializes in [ophthalmology](https://www.merriam-webster.com/dictionary/ophthalmology)
+
 * **Optical Coherence Tomography (OCT):** A non-invasive imaging test. It uses light waves to take cross-section pictures of the eye. It is able to show the retina’s, optic nerve and other parts of the eye´s distinctive layers. This allows the ophthalmologist to map and measure their thickness, and detect irregularities.
 
 * **Clinic:** a facility (as of a hospital) for diagnosis and treatment of outpatients.
 
 * **Outpatient:** a patient who is not hospitalized overnight but who visits a hospital, clinic, or associated facility for diagnosis or treatment.
+
+* **Patient:** an individual awaiting or under medical care and treatment.
+
+* **Exam:** the act of looking at or considering something carefully in order to discover something, especially a medical examination of part of your body.
+
+* **Admin:** short for administration: arrangements and tasks needed to control the operation of a plan, an organization, a person's activities, etc.
+
+* **Log:** a record of performance, events, or day-to-day activities.
 
 * **Interface:** the place at which independent and often unrelated systems meet and act on or communicate with each other.
 
