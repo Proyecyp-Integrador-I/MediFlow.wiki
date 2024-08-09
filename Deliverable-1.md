@@ -89,7 +89,7 @@ MediFlow's primary functions include data extraction from tomographic machines, 
 
 * **Ophthalmology:** a branch of medical science dealing with the structure, functions, and diseases of the eye.
 
-* **Ophthalmologist:** a physician who specializes in [ophthalmology](https://www.merriam-webster.com/dictionary/ophthalmology)
+* **Ophthalmologist:** a physician who specializes in ophthalmology.
 
 * **Optical Coherence Tomography (OCT):** A non-invasive imaging test. It uses light waves to take cross-section pictures of the eye. It is able to show the retina’s, optic nerve and other parts of the eye´s distinctive layers. This allows the ophthalmologist to map and measure their thickness, and detect irregularities.
 
