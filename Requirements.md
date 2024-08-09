@@ -10,7 +10,7 @@
 
 * **R-5**: The MediFlow System shall protectall emails that are sent to the patient with a password in a way that conforms to current Colombian regulations on personal medical data.
 
-* **R-6**: The MediFlow system should store user information, analyzed exams and operation logs in a database with appropriate encryption. (REVISAR)
+* **R-22**: The MediFlow System could provide the ophtalmologist with the ability to search for patients and their exam information. Queries should take less than 3 seconds.
 
 * **R-7**: The MediFlow System must allow the ophtalmologist to upload medical exams in PDF or image format to be read by the doctor in the time and effort expected of a traditional file upload (three steps).
 
