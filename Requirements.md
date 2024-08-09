@@ -24,7 +24,7 @@
 
 * **R-11**  The MediFlow System could allow the ophtalmologist to download files in a PDF or docx format  to be saved and sent or modified. With a message indicating the task was completed successfully
 
-* **R-12**: The MediFlow System shall store usage analytics in a database with adequate encryption
+* **R-12**: The MediFlow System shall obtain usage analytics in a database with adequate encryption
 
 * **R-13**:	The MediFlow System should display usage analytics in the interface in an organized and intuitive manner that clearly show all relevant information at a glance.
 
