@@ -128,3 +128,16 @@ It was difficult ensuring the requirements fulfilled the template. A lot of thou
 - **What have you planned for this week?**<br>
 
 I have planned to work on the first deliverable, as well as implementing some of the requirements in the codebase.
+
+# Weekly Report - Week 4 (08/8/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I did some corrections to the domain model. I also helped with the development of the deliverable 1.
+
+- **Are you facing any problem or issues?**<br>
+We didn't know we could start with the code for the project last week, so we will begin this week developing our project.
+
+- **What have you planned for this week?**<br>
+I will be in charge of developing the requirement for sprint 1:
+R-1: After the Ophtalmologist logs in The MediFlow System shall display medical exams that have not been analyzed in high quality image format.
