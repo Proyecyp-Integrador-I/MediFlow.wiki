@@ -30,7 +30,7 @@
 
 * **R-14**:	The MediFlow System could be able to send and receive from the clinic's server files containing patient exams so that it has more direct access to the exams and processes that are done there. It should have an uptime of 80%.
 
-* **R-15**:	The MediFlow System should have an intuitive interface to allow easy use for the users containing all necessary features needed within 5 button presses. 
+* **R-21**:	After the Ophtalmologist logs in The MediFlow System won't have a tutorial that teaches the user how to use the web application that should be easy enough to be completed in under 5 minutes, and 80% of users won't need to repeat the tutorial.
 
 * **R-16**:	The MediFlow System won't be able to receive from the examination device raw data on each patient´s exam that is used for this specific exam (OCT) due to the difficulty in accessing that information
 
