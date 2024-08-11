@@ -128,73 +128,136 @@ Inputs:
 1.	Upload files
 
 a.	Description: allow the ophthalmologist to upload medical exams, to be read by the doctor.
+
 b.	Source of input: User(doctor/ophthalmologists) through user interface.
+
 c.	Relationships to other inputs/outputs: Exam analysis and stores data.
+
 d.	Data formats: PDF, image, text.
+
 2.	Data field for exam interpretation:
 
 a.	Description: allow the ophthalmologist to write an analysis or observations for each exam if it has not been analyzed. 
+
 b.	Source of input: User(doctor/ophthalmologists) through user interface.
+
 c.	Relationships to other inputs/outputs: creation of PDF and email sending. 
+
 d.	Data formats: Text.
+
 3.	User authentication:
+
 a.	Description: validate the identity of the user before allowing use of the app. 
+
 b.	Source of input: User 
+
 c.	Relationships to other inputs/outputs: Is a necessary requisite for the others to be performed. 
+
 d.	Data formats: Text.
+
 4.	Add patients to be examined:
+
 a.	Description: allow the ophthalmologist to add patients to the examination list. 
+
 b.	Source of input: User(doctor/ophthalmologists) through user interface.
+
 c.	Relationships to other inputs/outputs: Search functionality and exam analysis.
+
 d.	Data formats: Text.
+
 5.	Search patients:
+
 a.	Description: allow the ophthalmologist to search for patients and their exam information, in a timely manner. 
+
 b.	Source of input: User(doctor/ophthalmologists) through user interface.
+
 c.	Timing: less than 3 seconds.
+
 d.	Relationships to other inputs/outputs: patients list and data display.
+
 e.	Data formats: Text.
 
 Outputs:
 1.	Display exams on screen
+
 a.	Description: Show the exams that have not been analyzed yet.
+
 b.	Source of output: User interface.
+
 c.	Relationships to other inputs/outputs: Upload files and analyze exams.
+
 d.	Data formats: PDF, image, text.
+
 2.	Create PDF with analyzed exam
+
 a.	Description: generate a PDF with the exam results and interpretation.
+
 b.	Source of output: downloadable file.
+
 c.	Relationships to other inputs/outputs: upload files, exam analysis, and OCR.
+
 d.	Data formats: PDF, image, text.
+
 3.	Send results to patients via email
+
 a.	Description: generate a PDF with the exam results and interpretation.
+
 b.	Source of output: downloadable file.
+
 c.	Timing: Within 10 seconds of receiving confirmation from the user. 
+
 d.	Relationships to other inputs/outputs: creation of PDF and user authentication.
+
 e.	Data formats: email with attached file (PDF).
+
 4.	Create a password for the PDF files
+
 a.	Description: Protect PDF files with a password before emailing them to the patients. 
+
 b.	Source of output: PDF file.
+
 c.	Relationships to other inputs/outputs: PDF file creation and email sending.
+
 d.	Data formats: Text.
+
 5.	Direct connection to the examination device
+
 a.	Description: receive raw data from each patient’s exams directly from the device.
+
 b.	Source of output: User interface.
+
 c.	Relationships to other inputs/outputs: display exams on screen.
+
 d.	Data formats: Exam data, PDF.
+
 6.	Exam transcription
+
 a.	Description: display exam transcription in an intuitive format to be checked by the doctor and sent to the patient. 
+
 b.	Source of output: Text file.
+
 c.	Relationships to other inputs/outputs: upload files, exam analysis, and OCR.
+
 d.	Data formats: Text.
+
 7.	Automatically analyze exams with AI
+
 a.	Description: analyze exams automatically with AI.
+
 b.	Source of output: user interface and database.
+
 c.	Relationships to other inputs/outputs: exam display and creation of PDF.
+
 d.	Data formats: PDF files, graphs, text. 
+
 8.	Obtain analytics on utilization statistics
+
 a.	Description: obtain usage analytics from the app and store them in a database to be used later. 
+
 b.	Source of output: user interface.
+
 c.	Relationships to other inputs/outputs: all activities the user performs in the app. 
+
 d.	Data formats: graphs, text, tables. 
 
 
