@@ -125,6 +125,26 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 ## 3.1 External Interfaces
 
 ## 3.2 Functions
+1.	Display exams on screen.
+2.	Have a data field for exam interpretation.
+3.	Have a PDF created with the analyzed exam.
+4.	Upload files.
+5.	Download files.
+6.	Send email to patients with exam information.
+7.	Create password for the PDF files sent via email.
+8.	Have user authentication.
+9.	Have an administrator user
+10.	Add patients to the examination list.
+11.	Provide “Search” to find patients easily.
+12.	Obtain analytics on utilization statistics. 
+13.	Data Display.
+14.	Connect to the clinic’s server
+15.	Provide a tutorial on app usage.
+16.	Have a direct connection to the examination device.
+17.	Exam transcription.
+18.	OCR on PDF file.
+19.	Store labeled data on exams to train AI.
+20.	Automatically analyze exams with AI.
 
 ## 3.3 Usability Requirements
 1.	Every feature that the user can carry out must be accessible in a maximum of five clicks after login
