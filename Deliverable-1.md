@@ -126,10 +126,10 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 Inputs:
 1.	Upload files
-a.	Description: allow the ophthalmologist to upload medical exams, to be read by the doctor.
-b.	Source of input: User(doctor/ophthalmologists) through user interface.
-c.	Relationships to other inputs/outputs: Exam analysis and stores data.
-d.	Data formats: PDF, image, text.
+**a.	Description: allow the ophthalmologist to upload medical exams, to be read by the doctor.
+**b.	Source of input: User(doctor/ophthalmologists) through user interface.
+**c.	Relationships to other inputs/outputs: Exam analysis and stores data.
+**d.	Data formats: PDF, image, text.
 2.	Data field for exam interpretation:
 a.	Description: allow the ophthalmologist to write an analysis or observations for each exam if it has not been analyzed. 
 b.	Source of input: User(doctor/ophthalmologists) through user interface.
