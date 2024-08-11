@@ -119,6 +119,7 @@ Resources used to write this deliverable include:
 https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 * Merriam-Webster. (n.d.). Merriam-Webster dictionary. Retrieved from https://www.merriam-webster.com/
 * https://simplicable.com/en/performance-requirements
+* Alfie. (2024, July 9). Inputs and outputs in solutions (4.1.6): IB DP Computer Science notes. TutorChase. https://www.tutorchase.com/notes/ib/computer-science/4-1-6-inputs-and-outputs-in-solutions 
 
 # 3. Specific Requirements
 
