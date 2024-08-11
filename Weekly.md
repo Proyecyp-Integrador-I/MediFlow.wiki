@@ -129,6 +129,19 @@ It was difficult ensuring the requirements fulfilled the template. A lot of thou
 
 I have planned to work on the first deliverable, as well as implementing some of the requirements in the codebase.
 
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+
+Finish correcting the requirements with the necessary template.
+
+- **Are you facing any problem or issues?**<br>
+
+It was difficult finishing all the requirement correctly while being aligned with the template. 
+
+- **What have you planned for this week?**<br>
+
+Working on the first deliverable and implementing requirements from the first sprint. 
+
 # Weekly Report - Week 4 (08/8/2024)
 
 ## Mateo Pineda
@@ -141,3 +154,14 @@ We didn't know we could start with the code for the project last week, so we wil
 - **What have you planned for this week?**<br>
 I will be in charge of developing the requirement for sprint 1:<br>
 R-1: After the Ophthalmologist logs in The MediFlow System shall display medical exams that have not been analyzed in high quality image format.
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+Finished requirement prioritization and started working on the deliverable 1.
+
+- **Are you facing any problem or issues?**<br>
+We got behind with starting the code due to difficulties in the understanding of the dates. 
+
+- **What have you planned for this week?**<br>
+I will be in charge of developing the requirement for sprint 1:<br>
+R-2: After the ophthalmologists logs in, The MediFlow System shall provide the ability to write an analysis for each exam if the exam has not been analyzed allowing the doctor to write observations on the exams. It must contain all features expected of a text editor such as bold, underline, etc.
