@@ -165,3 +165,12 @@ We got behind with starting the code due to difficulties in the understanding of
 - **What have you planned for this week?**<br>
 I will be in charge of developing the requirement for sprint 1:<br>
 R-11: The MediFlow System could allow the ophthalmologist to download files in a PDF or docx format to be saved and sent or modified. With a message indicating the task was completed successfully. 
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+I reviewed the first deliverable of the team, and carried out the programming of the requirements I was assigned to.
+
+- **Are you facing any problem or issues?**<br>
+We started to implement the requirements later than we should have, but overall we managed to divide labor effectively.
+- **What have you planned for this week?**<br>
+I will carry out the sprint retrospective with my team and continue to implement functional requirements.
