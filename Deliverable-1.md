@@ -322,4 +322,4 @@ d.	Data formats: graphs, text, tables.
 
 # 4. Video
 
-[![Demo CountPages alpha](https://i.gifer.com/CM9n.gif)](https://youtu.be/LPeDl9Eg3Yw)
+[![Watch the video](https://i.gifer.com/CM9n.gif)](https://youtu.be/LPeDl9Eg3Yw)
