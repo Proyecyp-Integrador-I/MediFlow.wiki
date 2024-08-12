@@ -1,7 +1,7 @@
 # 1. Introduction
 
 ## 1.1 Purpose
-The purpose of MediFlow is to streamline the process by which ophthalmologists review and analyze tomographic examination results. The software is being developed to address the challenges faced by ophthalmologists in managing and interpreting complex imaging data. MediFlow aims to enhance the efficiency and accuracy of data extraction and integration from tomographic exams, thereby reducing the time and effort required for reviewing these images and unifying the extracted data.
+The purpose of the MediFlow system is to streamline the process by which ophthalmologists review and analyze optical tomography examination results. The software is being developed to address the challenges faced by ophthalmologists in managing and interpreting complex imaging data. MediFlow aims to enhance the efficiency and accuracy of data extraction and integration from tomographic exams, thereby reducing the time and effort required for reviewing these images and unifying the extracted data.
 
 ## 1.2 Scope
 ### a) Software Products
