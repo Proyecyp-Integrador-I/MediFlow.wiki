@@ -54,7 +54,8 @@ MediFlow will be deployed in clinical environments with high reliability and upt
 **h) Site adaptation requirements:**  
 The software will be adaptable to different clinical settings, allowing customization based on the specific needs of each clinic or hospital, including language preferences, data formats, and integration with local healthcare systems.
 ### 1.3.2 Product Functions
-MediFlow's primary functions include data extraction from tomographic machines, integration with patient records, analysis and visualization of exam data, and secure sharing of results with other healthcare professionals. The software is designed to support decision-making in ophthalmology by providing a comprehensive toolset for managing and interpreting tomographic exam results.
+MediFlow's primary functions include an integrated examination pipeline with analysis and visualization of exam data, automatic sending of exam analysis to patients in the appropiate format. It will also contain data extraction from tomographic machines and integration with patient records. The software is designed to support exam analysis in ophthalmology by providing a comprehensive toolset for managing and interpreting tomographic exam results.
+
 ### 1.3.3 User Characteristics
 
 * **Ophthalmologist:** is the user that will interact the most with the system. Is a person with high educational level (graduate education). They have a lot of experience with the exams that are going to be analyzed. May require a short learning curve to use the system, but it should be easy enough to help this user with their daily tasks. No particular disabilities are expected from this type of user.
