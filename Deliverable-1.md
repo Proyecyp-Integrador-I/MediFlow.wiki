@@ -303,20 +303,31 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 * **FR-20**: The MediFlow System won't automatically analyze exams with AI to a high accuracy. (It is not likely due to the difficulty of this and the extent of the project.)
 
 ## 3.3 Usability Requirements
-1.	Every feature that the user can carry out must be accessible in a maximum of five clicks after login
-2.	The system must be easy to learn, so that more than 80% of users can figure out how to use it without outside help
-3.	The system must be resilient to error, forcing users to confirm on all actions that will cause permanent change.
-4.	The system must rank as a better way to analyze Optical Coherence Tomographies than alternatives for more than 70% of ophthalmologists surveyed
-5.	The system must enable ophthalmologists to increase the number of exams they are able to analyze per time period by 20%
+
+* **UR-1**: Every feature that the user can carry out must be accessible in a maximum of five clicks after login.
+
+* **UR-2**: The system must be easy to learn, so that more than 80% of users can figure out how to use it without outside help.
+
+* **UR-3**: The system must be resilient to error, forcing users to confirm on all actions that will cause permanent change.
+
+* **UR-4**: The system must rank as a better way to analyze Optical Coherence Tomographies than alternatives for more than 70% of ophthalmologists surveyed.
+
+* **UR-5**: The system must enable ophthalmologists to increase the number of exams they are able to analyze per time period by 20%.
 
 
 ## 3.4 Performance Requirements
-1.	The MediFlow system must be able to carry out all features that require processing (creation of PDF file, sending emails, etc) in under 5 seconds
-2.	The MediFlow system must be able to carry out all features relating to the user interface (navigation,loading the next exam, etc) in a way that is fluid and fast (less than 1.5 seconds after a click).
-3.	The MediFlow system must be able to concurrently handle usage by 50 ophtalmologists with 100 exams per user.
-4.	The MedifFlow system must appropriately encrypt all sensitive data stored in the database, such as names, passwords, id numbers, etc.
-5.	The failure rate for exam analysis in the MediFlow system must be less than 10%.
-6.	The system should be available 95% of the times it is needed.
+
+* **PR-1**: The MediFlow system must be able to carry out all features that require processing (creation of PDF file, sending emails, etc) in under 5 seconds.
+
+* **PR-2**: The MediFlow system must be able to carry out all features relating to the user interface (navigation, loading the next exam, etc) in a way that is fluid and fast (less than 1.5 seconds after a click).
+
+* **PR-3**: The MediFlow system must be able to concurrently handle usage by 50 ophthalmologists with 100 exams per user.
+
+* **PR-4**: The MediFlow system must appropriately encrypt all sensitive data stored in the database, such as names, passwords, ID numbers, etc.
+
+* **PR-5**: The failure rate for exam analysis in the MediFlow system must be less than 10%.
+
+* **PR-6**: The system should be available 95% of the times it is needed.
 
 ## 3.5 Logical Database Requirements
 
