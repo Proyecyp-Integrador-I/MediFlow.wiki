@@ -9,8 +9,8 @@ The purpose of the MediFlow system is to streamline the process by which ophthal
 
 ### b) Functionality
 - The MediFlow web application will:
-  - Facilitate the efficient review of tomographic examinations.
-  - Provide tools for automated data extraction, analysis, and integration.
+  - Facilitate the efficient analysis of OCT examinations.
+  - Provide tools for automated data extraction, analysis, and process automation.
   - Offer features such as unified data presentation and advanced analytics to aid clinical decision-making.
 
 ### c) Application and Benefits
