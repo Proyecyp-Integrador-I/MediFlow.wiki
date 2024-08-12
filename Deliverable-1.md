@@ -132,7 +132,7 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 ## 3.1 External Interfaces
 
-##Inputs:
+## Inputs:
 ### Upload files
 
 * **Description:** allow the ophthalmologist to upload medical exams, to be read by the doctor.
@@ -153,7 +153,7 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 * Data formats: Text.
 
-#### User authentication:
+### User authentication:
 
 * **Description:** validate the identity of the user before allowing use of the app. 
 
@@ -163,7 +163,7 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 * **Data formats:** Text.
 
-#### Add patients to be examined:
+### Add patients to be examined:
 
 * **Description:** allow the ophthalmologist to add patients to the examination list. 
 
@@ -173,7 +173,7 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 * **Data formats:** Text.
 
-#### Search patients:
+### Search patients:
 
 * **Description: **allow the ophthalmologist to search for patients and their exam information, in a timely manner. 
 
@@ -186,7 +186,7 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 * **Data formats:** Text.
 
 ## Outputs:
-#### Display exams on screen
+### Display exams on screen
 
 * **Description:** Show the exams that have not been analyzed yet.
 
