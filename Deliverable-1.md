@@ -350,4 +350,4 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 3. The MediFlow system must work with the data and limitations of the examination apparatus to generate automated conclusions. If the system connects to the examination apparatus, it is limited by the manufacturers on the data it can obtain.  
 
 # 4. Video
-https://youtu.be/LPeDl9Eg3Yw
+https://youtu.be/APLzatmXfBQ
