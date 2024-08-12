@@ -132,8 +132,8 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 ## 3.1 External Interfaces
 
-###Inputs:
-#### Upload files
+##Inputs:
+### Upload files
 
 * **Description:** allow the ophthalmologist to upload medical exams, to be read by the doctor.
 
@@ -161,7 +161,7 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 * **Relationships to other inputs/outputs:** It is a necessary requisite to ensure proper security of the system, and prevent malicious actors from accessing critical patient data. 
 
-* Data formats: Text.
+* **Data formats:** Text.
 
 #### Add patients to be examined:
 
@@ -185,16 +185,16 @@ https://www.aao.org/eye-health/treatments/what-is-optical-coherence-tomography
 
 * **Data formats:** Text.
 
-### Outputs:
+## Outputs:
 #### Display exams on screen
 
-Description: Show the exams that have not been analyzed yet.
+* **Description:** Show the exams that have not been analyzed yet.
 
-Source of output: User interface.
+* **Source of output:** User interface.
 
-Relationships to other inputs/outputs: Upload files and analyze exams.
+* **Relationships to other inputs/outputs:** Upload files and analyze exams.
 
-Data formats: PDF, image, text.
+* **Data formats:** PDF, image, text.
 
 ### Create PDF with analyzed exam
 
