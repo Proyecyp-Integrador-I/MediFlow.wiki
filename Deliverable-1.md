@@ -5,7 +5,7 @@ The purpose of the MediFlow system is to streamline the process by which ophthal
 
 ## 1.2 Scope
 ### a) Software Products
-- **MediFlow Web Application**: The main software product is a web-based application designed for ophthalmologists.
+- **MediFlow Web Application**: The main software product is a web-based application designed for ophthalmologists that carry out OCT.
 
 ### b) Functionality
 - The MediFlow web application will:
