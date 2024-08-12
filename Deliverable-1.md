@@ -34,7 +34,7 @@ MediFlow is an integral part of a larger healthcare system aimed at improving th
 MediFlow interfaces with existing electronic health record (EHR) systems, allowing seamless data exchange between the tomographic exam results and patient medical histories.
 
 **b) User interfaces:**  
-The software will feature a user-friendly web interface tailored for ophthalmologists, with intuitive navigation, customizable dashboards, and detailed data visualization tools.
+The software will feature a user-friendly web interface tailored for ophthalmologists, with intuitive navigation, customizable dashboards, and detailed data visualization.
 
 **c) Hardware interfaces:**  
 MediFlow is compatible with standard medical imaging devices, particularly those used in ophthalmology. It will interface directly with tomographic machines to extract and process data.
