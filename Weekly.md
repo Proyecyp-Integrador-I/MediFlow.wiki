@@ -164,4 +164,4 @@ We got behind with starting the code due to difficulties in the understanding of
 
 - **What have you planned for this week?**<br>
 I will be in charge of developing the requirement for sprint 1:<br>
-R-2: After the ophthalmologists logs in, The MediFlow System shall provide the ability to write an analysis for each exam if the exam has not been analyzed allowing the doctor to write observations on the exams. It must contain all features expected of a text editor such as bold, underline, etc.
+R-11: The MediFlow System could allow the ophthalmologist to download files in a PDF or docx format to be saved and sent or modified. With a message indicating the task was completed successfully. 
