@@ -174,3 +174,15 @@ I reviewed the first deliverable of the team, and carried out the programming of
 We started to implement the requirements later than we should have, but overall we managed to divide labor effectively.
 - **What have you planned for this week?**<br>
 I will carry out the sprint retrospective with my team and continue to implement functional requirements.
+
+# Weekly Report - Week 5 (19/8/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I worked on my requirement (visualization of the PDF in the browser) and the deliverable 1.
+
+- **Are you facing any problem or issues?**<br>
+Last week I had some issues with browser compatibility when I was implementing my requirement but I solved it.
+
+- **What have you planned for this week?**<br>
+This week we planned our next sprint and assigned new requirements. i will be working on
