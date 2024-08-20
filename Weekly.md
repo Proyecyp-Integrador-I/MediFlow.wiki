@@ -185,4 +185,4 @@ Last week I worked on my requirement (visualization of the PDF in the browser) a
 Last week I had some issues with browser compatibility when I was implementing my requirement but I solved it.
 
 - **What have you planned for this week?**<br>
-This week we planned our next sprint and assigned new requirements. i will be working on
+This week we planned our next sprint and assigned new requirements. I will be working on the requirement of having an admin user.
