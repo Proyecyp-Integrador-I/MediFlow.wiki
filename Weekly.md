@@ -223,3 +223,14 @@ This week we planned our next sprint and assigned new requirements. I will be wo
 - **What have you planned for this week?**  
 We will plan the sprint, and I will start working on adding patients and sending the emails.
 
+## Sara Zuluaga Trujillo
+
+- **What work did I complete last week?**  
+  I worked on my assigned requirement for the first sprint and finished the first deliverable. 
+
+- **Are you facing any problems or issues?**  
+  Due to a change in the group, my assigned requirement became different, so doing it in such little time wasn't easy. 
+
+- **What have you planned for this week?**  
+We will plan the next sprint, and I'll be working on generating a password to protect the PDF files sent via email. 
+
