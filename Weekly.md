@@ -175,6 +175,20 @@ We started to implement the requirements later than we should have, but overall 
 - **What have you planned for this week?**<br>
 I will carry out the sprint retrospective with my team and continue to implement functional requirements.
 
+## Juan José Jara Calle
+
+- **What work did I complete last week?**  
+  Last week, I reviewed and corrected the domain model. Additionally, I contributed to the development of Deliverable 1. I also reviewed the first deliverable and worked on the assigned programming requirements.
+
+- **Are you facing any problems or issues?**  
+  We were unaware that we could begin coding the project last week, which caused delays. There were also difficulties in understanding the deadlines, which further delayed our start. However, we managed to effectively divide the work among the team.
+
+- **What have you planned for this week?**  
+  This week, I will be responsible for developing the requirements for Sprint 2:
+  - FR-8: The MediFlow System should support user authentication that differentiates between roles with appropriate encryption.
+  Additionally, I will lead the sprint retrospective and continue implementing the functional requirements.
+
+
 # Weekly Report - Week 5 (19/8/2024)
 
 ## Mateo Pineda
@@ -186,3 +200,14 @@ Last week I had some issues with browser compatibility when I was implementing m
 
 - **What have you planned for this week?**<br>
 This week we planned our next sprint and assigned new requirements. I will be working on the requirement of having an admin user.
+
+## Juan José Jara Calle
+
+- **What work did I complete last week?**  
+  Last week, I helped with the requirement for downloading PDFs and contributed to Deliverable 1.
+
+- **Are you facing any problems or issues?**  
+  Last week, I encountered some issues with browser compatibility when assisting with the PDF download requirement, but I was able to resolve them.
+
+- **What have you planned for this week?**  
+  This week, we planned our next sprint and assigned new requirements. I will be working on the requirement for creating an admin user.
