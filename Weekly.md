@@ -211,3 +211,15 @@ This week we planned our next sprint and assigned new requirements. I will be wo
 
 - **What have you planned for this week?**  
   This week, we planned our next sprint and assigned new requirements. I will be working on the requirement for creating an admin user.
+
+## Esetban Alvarez Zuluaga
+
+- **What work did I complete last week?**  
+  I worked on my assigned requirements for the first deliverable, and started planning for the next sprint.
+
+- **Are you facing any problems or issues?**  
+  I faced issues generating the document to the clinic´s specification, but I managed to do it.
+
+- **What have you planned for this week?**  
+We will plan the sprint, and I will start working on adding patients and sending the emails.
+
