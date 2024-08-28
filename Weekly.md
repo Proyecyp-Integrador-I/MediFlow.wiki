@@ -234,3 +234,14 @@ We will plan the sprint, and I will start working on adding patients and sending
 - **What have you planned for this week?**  
 We will plan the next sprint, and I'll be working on generating a password to protect the PDF files sent via email. 
 
+# Weekly Report - Week 6 (27/8/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week we planned our next sprint and divided responsibilities.
+
+- **Are you facing any problem or issues?**<br>
+All issues have been solved by now. I am not facing new problems or issues at the moment.
+
+- **What have you planned for this week?**<br>
+This week I will be working on the frontend of the admin user page.
