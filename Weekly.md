@@ -212,7 +212,7 @@ This week we planned our next sprint and assigned new requirements. I will be wo
 - **What have you planned for this week?**  
   This week, we planned our next sprint and assigned new requirements. I will be working on the requirement for creating an admin user.
 
-## Esetban Alvarez Zuluaga
+## Esteban Alvarez Zuluaga
 
 - **What work did I complete last week?**  
   I worked on my assigned requirements for the first deliverable, and started planning for the next sprint.
@@ -245,3 +245,14 @@ All issues have been solved by now. I am not facing new problems or issues at th
 
 - **What have you planned for this week?**<br>
 This week I will be working on the frontend of the admin user page.
+
+## Esteban Alvarez Zuluaga
+
+- **What work did I complete last week?**  
+  I added further UX features to the product, and researched how to do my other assigned requirement.
+
+- **Are you facing any problems or issues?**  
+  I faced issues when defining how the user experience should be, and how to optimize the experience for stakeholders.
+
+- **What have you planned for this week?**  
+I will work on the second deliverable and continue to implement my assigned requirements.
