@@ -256,3 +256,14 @@ This week I will be working on the frontend of the admin user page.
 
 - **What have you planned for this week?**  
 I will work on the second deliverable and continue to implement my assigned requirements.
+
+## Sara Zuluaga Trujillo
+
+- **What work did I complete last week?**  
+  We planned and divided the second sprint. 
+
+- **Are you facing any problems or issues?**  
+  Not currently as I am in a research phase. 
+
+- **What have you planned for this week?**  
+I will keep researching to complete my assigned requirements. 
