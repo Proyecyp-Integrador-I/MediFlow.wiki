@@ -267,3 +267,14 @@ I will work on the second deliverable and continue to implement my assigned requ
 
 - **What have you planned for this week?**  
 I will keep researching to complete my assigned requirements. 
+
+## Juan José Jara Calle
+
+- **What work did I complete last week?**  
+  We organized and allocated tasks for the second sprint.
+
+- **Are you facing any problems or issues?**  
+  None at the moment, as I'm focused on research.
+
+- **What have you planned for this week?**  
+  I’ll continue my research to fulfill the requirements assigned to me.
