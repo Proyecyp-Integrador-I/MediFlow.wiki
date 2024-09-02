@@ -3,6 +3,7 @@
 
 ## 1.2 Component Diagram
 <img width="612" alt="image" src="https://github.com/user-attachments/assets/52d3e3d9-327c-4f1d-8305-2e67ca49aa21">
+
 https://tinyurl.com/mr3tk8yb
 
 ## 1.3 Data Model
