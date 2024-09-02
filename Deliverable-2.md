@@ -7,6 +7,8 @@
 https://tinyurl.com/mr3tk8yb
 
 ## 1.3 Data Model
+![image](https://github.com/user-attachments/assets/b65e2a8b-685b-4730-88ed-96ec26c45ed6)
+
 
 # 2. Mockups
 
