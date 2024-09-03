@@ -278,3 +278,15 @@ I will keep researching to complete my assigned requirements.
 
 - **What have you planned for this week?**  
   I’ll continue my research to fulfill the requirements assigned to me.
+
+# Weekly Report - Week 7 (02/9/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I finished the front end of the administrator page.
+
+- **Are you facing any problem or issues?**<br>
+We made some tweaks to the models based on our new data model. I changed the ophthalmologist model and that raised a lot of errors when running the server, but after some modifications in various files of the project I got it running again with no issues.
+
+- **What have you planned for this week?**<br>
+This week I will be working on the backend and functionality of the administrator page. Additionally, I will be working with my team in the deliverable 2.
