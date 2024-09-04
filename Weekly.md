@@ -290,3 +290,13 @@ We made some tweaks to the models based on our new data model. I changed the oph
 
 - **What have you planned for this week?**<br>
 This week I will be working on the backend and functionality of the administrator page. Additionally, I will be working with my team in the deliverable 2.
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+I finished the functional requirements of sending an email and adding patients. I helped in making the required diagrams for deliverable 2.
+
+- **Are you facing any problem or issues?**<br>
+Nailing down the authentication flow was tricky, and I had to learn about oauth 2 and gmail APIs. Designing the diagrams proved harder than expected.
+
+- **What have you planned for this week?**<br>
+I will not be able to work on the project this week so I have finished my responsibilities on deliverable 2 ahead of time.
