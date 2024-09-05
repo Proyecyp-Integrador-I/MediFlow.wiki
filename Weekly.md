@@ -300,3 +300,13 @@ Nailing down the authentication flow was tricky, and I had to learn about oauth 
 
 - **What have you planned for this week?**<br>
 I will not be able to work on the project this week so I have finished my responsibilities on deliverable 2 ahead of time.
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+I am finishing my assigned requirement for the deliverable 2. 
+
+- **Are you facing any problem or issues?**<br>
+Working together has sometimes been a bit slow. 
+
+- **What have you planned for this week?**<br>
+Finish my planned requirement and work on the video for the second deliverable.
