@@ -310,3 +310,14 @@ Working together has sometimes been a bit slow.
 
 - **What have you planned for this week?**<br>
 Finish my planned requirement and work on the video for the second deliverable.
+
+
+## Juan José Jara Calle 
+- **What work did I complete last week?**<br>
+Last week I Helped my teammates with some git and github issues.
+
+- **Are you facing any problem or issues?**<br>
+Actually I didn't have any problem.
+
+- **What have you planned for this week?**<br>
+Start coding the solution for my requirements for this sprint
