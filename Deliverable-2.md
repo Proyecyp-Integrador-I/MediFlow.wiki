@@ -5,9 +5,9 @@
 https://www.canva.com/design/DAGPQE_6iOI/mgeHkWq_kYnUOvQMxEIs5w/edit?utm_content=DAGPQE_6iOI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 ## 1.2 Component Diagram
-<img width="612" alt="image" src="https://github.com/user-attachments/assets/52d3e3d9-327c-4f1d-8305-2e67ca49aa21">
+![Component Diagram](https://github.com/user-attachments/assets/89ca9765-925f-4419-9ba2-47ebc42e5793)
 
-https://tinyurl.com/mr3tk8yb
+https://tinyurl.com/23bn32be
 
 ## 1.3 Data Model
 ![image](https://github.com/user-attachments/assets/b65e2a8b-685b-4730-88ed-96ec26c45ed6)
