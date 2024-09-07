@@ -7,7 +7,7 @@ https://www.canva.com/design/DAGPQE_6iOI/mgeHkWq_kYnUOvQMxEIs5w/edit?utm_content
 ## 1.2 Component Diagram
 ![Component Diagram](https://github.com/user-attachments/assets/89ca9765-925f-4419-9ba2-47ebc42e5793)
 
-https://tinyurl.com/23bn32be
+https://tinyurl.com/4xdkmthm
 
 ## 1.3 Data Model
 ![image](https://github.com/user-attachments/assets/b65e2a8b-685b-4730-88ed-96ec26c45ed6)
