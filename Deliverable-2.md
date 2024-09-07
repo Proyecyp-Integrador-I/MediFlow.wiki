@@ -1,6 +1,6 @@
 # 1. Architecture and Data
 ## 1.1 Deployment Diagram
-![image](https://github.com/user-attachments/assets/f807e971-e4de-482e-b603-921cb7ed03ab)
+![Deployment Diagram](https://github.com/user-attachments/assets/e0da1abc-14b9-43b0-845b-ce5f21966c72)
 
 https://www.canva.com/design/DAGPQE_6iOI/mgeHkWq_kYnUOvQMxEIs5w/edit?utm_content=DAGPQE_6iOI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
