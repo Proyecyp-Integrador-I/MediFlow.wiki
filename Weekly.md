@@ -321,3 +321,15 @@ Actually I didn't have any problem.
 
 - **What have you planned for this week?**<br>
 Start coding the solution for my requirements for this sprint
+
+# Weekly Report - Week 8 (08/9/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I implemented the add patient and add ophthalmologist functionality to the admin user.
+
+- **Are you facing any problem or issues?**<br>
+I had an issue making a stash in git and I lost all the code I had not pushed, but I did it again and learned how to use git stash.
+
+- **What have you planned for this week?**<br>
+This week I'm finishing the CRUD for the admin user and I will work on the deliverable 2.
