@@ -14,5 +14,7 @@ https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
 
 
 # 2. Mockups
+https://www.figma.com/design/c4PrEWlEncPV1oWBvjhX8t/MediFlow-Wireframe?node-id=0-1&t=DFkoiV0XHofZcpQB-1
 
 # 3. Video
+https://youtu.be/_wcztCn1dCw
