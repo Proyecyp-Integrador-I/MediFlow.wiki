@@ -333,3 +333,13 @@ I had an issue making a stash in git and I lost all the code I had not pushed, b
 
 - **What have you planned for this week?**<br>
 This week I'm finishing the CRUD for the admin user and I will work on the deliverable 2.
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+I worked on my assigned requirement for the second sprint. 
+
+- **Are you facing any problem or issues?**<br>
+I didn't have access to something I needed to run my part correctly, but I got it before the deliverable was due. 
+
+- **What have you planned for this week?**<br>
+Finished my assigned requirement and the video for deliverable 2. 
