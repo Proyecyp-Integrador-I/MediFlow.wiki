@@ -343,3 +343,13 @@ I didn't have access to something I needed to run my part correctly, but I got i
 
 - **What have you planned for this week?**<br>
 Finished my assigned requirement and the video for deliverable 2. 
+
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+Last week I implemented the model for CustomUsers and created the login system.
+
+- **Are you facing any problem or issues?**<br>
+I haven´t any this week.
+
+- **What have you planned for this week?**<br>
+I will work on the deliverable 2 and prepare for the presentation.
