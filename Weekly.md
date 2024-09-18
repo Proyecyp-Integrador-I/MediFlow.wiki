@@ -365,3 +365,13 @@ This week we had almost all of our work done so I faced no issues.
 
 - **What have you planned for this week?**<br>
 This week we are going to have a meeting to reflect on the past sprint and work on our sprint retrospective.
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+Last week we finished the second deliverable.
+
+- **Are you facing any problem or issues?**<br>
+Not really, we were ahead of time with the second sprint, so everything ran smoothly. 
+
+- **What have you planned for this week?**<br>
+Do the retrospective for the second sprint and plan the third sprint, this will be done in a meeting with the group. 
