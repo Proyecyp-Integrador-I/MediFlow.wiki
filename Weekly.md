@@ -353,3 +353,15 @@ I haven´t any this week.
 
 - **What have you planned for this week?**<br>
 I will work on the deliverable 2 and prepare for the presentation.
+
+# Weekly Report - Week 9 (17/9/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week we worked on deliverable 2, and I prepared my elevator pitch as well.
+
+- **Are you facing any problem or issues?**<br>
+This week we had almost all of our work done so I faced no issues.
+
+- **What have you planned for this week?**<br>
+This week we are going to have a meeting to reflect on the past sprint and work on our sprint retrospective.
