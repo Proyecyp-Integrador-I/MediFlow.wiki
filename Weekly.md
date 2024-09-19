@@ -385,3 +385,13 @@ No, I had done my requirements ahead of time so everything went smoothly.
 
 - **What have you planned for this week?**<br>
 Retrospective for the sprint, plan the next one, and present the requirements I did. 
+
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+We finished and presented the second deliverable.
+
+- **Are you facing any problem or issues?**<br>
+No, i'm not. 
+
+- **What have you planned for this week?**<br>
+Retrospective for the sprint and plan the next one. 
