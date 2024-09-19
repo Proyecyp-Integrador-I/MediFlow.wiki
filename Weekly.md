@@ -375,3 +375,13 @@ Not really, we were ahead of time with the second sprint, so everything ran smoo
 
 - **What have you planned for this week?**<br>
 Do the retrospective for the second sprint and plan the third sprint, this will be done in a meeting with the group. 
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+The second deliverable was finished and presented.
+
+- **Are you facing any problem or issues?**<br>
+No, I had done my requirements ahead of time so everything went smoothly. 
+
+- **What have you planned for this week?**<br>
+Retrospective for the sprint, plan the next one, and present the requirements I did. 
