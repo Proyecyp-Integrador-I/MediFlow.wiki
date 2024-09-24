@@ -395,3 +395,15 @@ No, i'm not.
 
 - **What have you planned for this week?**<br>
 Retrospective for the sprint and plan the next one. 
+
+# Weekly Report - Week 10 (24/09/2024)
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+We did the presentation for the second sprint and organized the third. 
+
+- **Are you facing any problem or issues?**<br>
+Not really, as I am working ahead of time for this sprint, so everything ran smoothly. 
+
+- **What have you planned for this week?**<br>
+Work on my assigned requirement: provide search functionality to find patients. Also, I plan to work on the front end, to have a more appealing and intuitive website. 
