@@ -398,6 +398,16 @@ Retrospective for the sprint and plan the next one.
 
 # Weekly Report - Week 10 (24/09/2024)
 
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week we finished with deliverable 2 and did our sprint retrospective.
+
+- **Are you facing any problem or issues?**<br>
+This week we have not faced any problems.
+
+- **What have you planned for this week?**<br>
+This week we will plan sprint number 3 and assign responsibilities to each member.
+
 ## Sara Zuluaga Trujillo
 - **What work did I complete last week?**<br>
 We did the presentation for the second sprint and organized the third. 
