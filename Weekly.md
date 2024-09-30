@@ -417,3 +417,13 @@ Not really, as I am working ahead of time for this sprint, so everything ran smo
 
 - **What have you planned for this week?**<br>
 Work on my assigned requirement: provide search functionality to find patients. Also, I plan to work on the front end, to have a more appealing and intuitive website. 
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+We carried out the sprint retrospective for the second sprint and planned the third one.
+
+- **Are you facing any problem or issues?**<br>
+No, we organized ourselves effectively for the previous sprint so there were no problems, and now we have planned the sprint correcctly
+
+- **What have you planned for this week?**<br>
+I will work on my assigned requirements on the planning phase, determining what tools I have to use to implement my requirements of OCR on the pdf files. I also want to speak with the end user to see if the project conforms to their needs, and determine if small changes have to be made.
