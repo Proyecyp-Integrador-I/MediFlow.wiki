@@ -427,3 +427,14 @@ No, we organized ourselves effectively for the previous sprint so there were no 
 
 - **What have you planned for this week?**<br>
 I will work on my assigned requirements on the planning phase, determining what tools I have to use to implement my requirements of OCR on the pdf files. I also want to speak with the end user to see if the project conforms to their needs, and determine if small changes have to be made.
+
+
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+Last week we finished with deliverable 2 and did our sprint retrospective.
+
+- **Are you facing any problem or issues?**<br>
+This week we have not faced any problems.
+
+- **What have you planned for this week?**<br>
+This week we will plan sprint number 3 and assign responsibilities to each member.
