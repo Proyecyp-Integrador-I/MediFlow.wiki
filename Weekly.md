@@ -439,7 +439,7 @@ This week we have not faced any problems.
 - **What have you planned for this week?**<br>
 This week we will plan sprint number 3 and assign responsibilities to each member.
 
-# Weekly Report - Week 10 (24/09/2024)
+# Weekly Report - Week 11 (02/10/2024)
 
 ## Mateo Pineda
 - **What work did I complete last week?**<br>
