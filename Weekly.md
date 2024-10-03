@@ -438,3 +438,15 @@ This week we have not faced any problems.
 
 - **What have you planned for this week?**<br>
 This week we will plan sprint number 3 and assign responsibilities to each member.
+
+# Weekly Report - Week 10 (24/09/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week we assigned the requirements that each member will develop.
+
+- **Are you facing any problem or issues?**<br>
+This week I have not faced any major challenges.
+
+- **What have you planned for this week?**<br>
+This week I am working on the statistics module and preparing the deliverable 3.
