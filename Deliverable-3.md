@@ -3,6 +3,10 @@
 ## 1.1 Deployment Diagram
 
 ## 1.2 Component Diagram
+![Untitled](https://github.com/user-attachments/assets/b66ecbd0-abcd-4b67-8e3e-ae495721de1e)
+https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
+
+No changes made to this diagram.
 
 ## 1.3 Data Model
 
