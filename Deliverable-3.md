@@ -22,6 +22,8 @@ Automatización que mejora tu visión
 ## Logo
 ![image](https://github.com/user-attachments/assets/2eba7e6b-6d55-4743-a655-9e549fe0c42b)
 
+## Screenshots
+
 # 3. Video
 
 
