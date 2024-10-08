@@ -14,7 +14,7 @@ No changes made to this diagram.
 
 ## 1.3 Data Model
 ### Model
-![image (1)](https://github.com/user-attachments/assets/e698282e-bb75-415e-b89d-fdc722868e00)
+![image (2)](https://github.com/user-attachments/assets/b217f3e4-762a-4443-a0d6-b4e813dcb9bf)
 
 **Changes:** added an attribute to the Exam table (analysis_date).
 
