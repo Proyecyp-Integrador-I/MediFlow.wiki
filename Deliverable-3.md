@@ -13,12 +13,12 @@ https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
 No changes made to this diagram.
 
 ## 1.3 Data Model
-# Model
+### Model
 ![image](https://github.com/user-attachments/assets/28219377-847f-420e-90ca-e377afc391b9)
 
 **Changes:** added an attribute to the Exam table (analysis_date).
 
-# Data Dictionary
+### Data Dictionary
 
 # 2. Corporate Image
 
