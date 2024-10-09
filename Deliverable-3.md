@@ -36,9 +36,9 @@ Automatización que mejora tu visión
 
 # 3. Video
 
-|                    | **Ophthalmologist** |                                                       |
+|                     **Ophthalmologist**                                                      |
 |--------------------|-----------------|-------------------------------------------------------|
-| Variable           | Type            | Description                                           |
+| **Variable**           | **Type**            | **Description**                                           |
 | id_ophthalmologist | Integer         | A consecutive number to identify each ophthalmologist |
 | name               | String          | Ophthalmologist's name                                |
 | last_name          | String          | Ophthalmologist's last name                           |
