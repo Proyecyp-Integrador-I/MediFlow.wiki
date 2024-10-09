@@ -36,7 +36,7 @@ Automatización que mejora tu visión
 
 # 3. Video
 
-###**Ophthalmologist**
+### **Ophthalmologist**
 
 | **Variable**           | **Type**            | **Description**                               |
 |--------------------|-----------------|-------------------------------------------------------|
