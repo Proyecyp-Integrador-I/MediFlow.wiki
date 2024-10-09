@@ -19,6 +19,30 @@ No changes made to this diagram.
 **Changes:** added an attribute to the Exam table (analysis_date).
 
 ### Data Dictionary
+### **Ophthalmologist**
+
+| **Variable**       | **Type**        | **Description**                                       |
+|--------------------|-----------------|-------------------------------------------------------|
+| id_ophthalmologist | Integer         | A consecutive number to identify each ophthalmologist |
+| name               | String          | Ophthalmologist's name                                |
+| last_name          | String          | Ophthalmologist's last name                           |
+| email              | String          | Ophthalmologist's email address                       |
+| medical_license    | String          | Ophthalmologist's medical license number              |
+| specialty          | String          | Ophthalmologist's specialty or subespecialty          |
+| id_user            | Integer         | Foreign key to the User table                         |
+| id_clinic          | Integer         | Foreign key to the Clinic table                       |
+### **Patient**
+| **Variable**         | **Type**      | **Description**                                                    |
+|------------------|-----------|----------------------------------------------------------------|
+| id_patient       | Integer   | A consecutive number to identify each patient                  |
+| name             | String    | Patient's name                                                 |
+| last_name        | String    | Patient's last name                                            |
+| identification   | String    | Patient's identification number                                |
+| email            | String    | Patient's email address                                        |
+| age              | Integer   | Patient's age                                                  |
+| date_of_birth    | Date      | Patient's date of birth                                        |
+| gender           | Character | A single character ('M' or 'F') detailing the patient's gender |
+| health_insurance | String    | Name of the patient's health insurance                         |
 
 # 2. Corporate Image
 
@@ -35,16 +59,3 @@ Automatización que mejora tu visión
 ## Screenshots
 
 # 3. Video
-
-### **Ophthalmologist**
-
-| **Variable**           | **Type**            | **Description**                               |
-|--------------------|-----------------|-------------------------------------------------------|
-| id_ophthalmologist | Integer         | A consecutive number to identify each ophthalmologist |
-| name               | String          | Ophthalmologist's name                                |
-| last_name          | String          | Ophthalmologist's last name                           |
-| email              | String          | Ophthalmologist's email address                       |
-| medical_license    | String          | Ophthalmologist's medical license number              |
-| specialty          | String          | Ophthalmologist's specialty or subespecialty          |
-| id_user            | Integer         | Foreign key to the User table                         |
-| id_clinic          | Integer         | Foreign key to the Clinic table  
