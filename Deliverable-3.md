@@ -154,5 +154,7 @@ Automatización que mejora tu visión
 ![WhatsApp Image 2024-10-15 at 7 30 15 PM](https://github.com/user-attachments/assets/c9fcaf3c-8d69-4ed3-9ddd-63c2817495cb)
 
 ## Screenshots
+![imagen](https://github.com/user-attachments/assets/fd0beba5-a94c-4ed6-ac86-2e86384acaf7)
+![imagen](https://github.com/user-attachments/assets/9c77b33c-03cd-462e-883c-ff318b83ca08)
 
 # 3. Video
