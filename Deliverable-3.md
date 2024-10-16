@@ -151,7 +151,7 @@ No changes made to this diagram.
 Automatización que mejora tu visión
 
 ## Logo
-![logo_app](https://github.com/user-attachments/assets/90592d9f-f922-41a1-bc10-c0ac643aa692)
+![WhatsApp Image 2024-10-15 at 7 30 15 PM](https://github.com/user-attachments/assets/c9fcaf3c-8d69-4ed3-9ddd-63c2817495cb)
 
 ## Screenshots
 
