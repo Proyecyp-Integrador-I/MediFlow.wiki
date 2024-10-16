@@ -151,7 +151,7 @@ No changes made to this diagram.
 Automatización que mejora tu visión
 
 ## Logo
-![image](https://github.com/user-attachments/assets/2eba7e6b-6d55-4743-a655-9e549fe0c42b)
+![logo_app](https://github.com/user-attachments/assets/90592d9f-f922-41a1-bc10-c0ac643aa692)
 
 ## Screenshots
 
