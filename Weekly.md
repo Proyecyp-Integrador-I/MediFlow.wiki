@@ -450,3 +450,15 @@ This week I have not faced any major challenges.
 
 - **What have you planned for this week?**<br>
 This week I am working on the statistics module and preparing the deliverable 3.
+
+# Weekly Report - Week 12 (16/10/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I finished the statistics module.
+
+- **Are you facing any problem or issues?**<br>
+This week I have had some troubles refactoring the code and with the front end but my teammates helped me out and we finished it.
+
+- **What have you planned for this week?**<br>
+This week I am working on the final details of deliverable 3.
