@@ -461,6 +461,16 @@ This week I don't have any problem.
 - **What have you planned for this week?**<br>
 This week I will search how to implement OCR data extraction from python
 
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+We assigned the tasks each member had to carry out.
+
+- **Are you facing any problem or issues?**<br>
+None.
+
+- **What have you planned for this week?**<br>
+I will start planning for how to implement the text extraction.
+
 # Weekly Report - Week 12 (16/10/2024)
 
 ## Mateo Pineda
@@ -482,3 +492,13 @@ This week I have had some troubles healping my teammates with those requirements
 
 - **What have you planned for this week?**<br>
 This week I am working on the final details of deliverable 3.
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+I started implementing the advanced text extraction to automatically extract patient data.
+
+- **Are you facing any problem or issues?**<br>
+I had some problems with regular expressions, and Django views and database system, but in the end managed to get the requirement working.
+
+- **What have you planned for this week?**<br>
+Finish deliverable 3 and plan the next one.
