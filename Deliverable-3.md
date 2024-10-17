@@ -157,6 +157,7 @@ Automatización que mejora tu visión
 ![imagen](https://github.com/user-attachments/assets/fd0beba5-a94c-4ed6-ac86-2e86384acaf7)
 ![imagen](https://github.com/user-attachments/assets/9c77b33c-03cd-462e-883c-ff318b83ca08)
 ![imagen](https://github.com/user-attachments/assets/fabfede5-e527-4292-9026-9d9341a1c4b1)
-
+![imagen](https://github.com/user-attachments/assets/6d1158df-09a7-4d10-a896-b7ae166cd539)
+![imagen](https://github.com/user-attachments/assets/a2df155f-02ab-4ed1-b32f-202c4e810b4f)
 
 # 3. Video
