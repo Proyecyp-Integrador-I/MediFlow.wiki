@@ -161,3 +161,4 @@ Automatización que mejora tu visión
 ![imagen](https://github.com/user-attachments/assets/a2df155f-02ab-4ed1-b32f-202c4e810b4f)
 
 # 3. Video
+https://www.youtube.com/watch?v=8onVFc2wuAE
