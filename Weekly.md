@@ -473,7 +473,7 @@ This week I have had some troubles refactoring the code and with the front end b
 - **What have you planned for this week?**<br>
 This week I am working on the final details of deliverable 3.
 
-## Mateo Pineda
+## Juan José Jara Calle
 - **What work did I complete last week?**<br>
 Last week I implemented succesfully the OCR data extraction.
 
