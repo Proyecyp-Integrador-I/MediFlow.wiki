@@ -451,6 +451,16 @@ This week I have not faced any major challenges.
 - **What have you planned for this week?**<br>
 This week I am working on the statistics module and preparing the deliverable 3.
 
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+Last week we assigned the requirements that each member will develop.
+
+- **Are you facing any problem or issues?**<br>
+This week I don't have any problem.
+
+- **What have you planned for this week?**<br>
+This week I will search how to implement OCR data extraction from python
+
 # Weekly Report - Week 12 (16/10/2024)
 
 ## Mateo Pineda
@@ -459,6 +469,16 @@ Last week I finished the statistics module.
 
 - **Are you facing any problem or issues?**<br>
 This week I have had some troubles refactoring the code and with the front end but my teammates helped me out and we finished it.
+
+- **What have you planned for this week?**<br>
+This week I am working on the final details of deliverable 3.
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I implemented succesfully the OCR data extraction.
+
+- **Are you facing any problem or issues?**<br>
+This week I have had some troubles healping my teammates with those requirements but it's not a major trouble.
 
 - **What have you planned for this week?**<br>
 This week I am working on the final details of deliverable 3.
