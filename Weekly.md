@@ -514,3 +514,13 @@ No problems arose since the last weekly week.
 
 - **What have you planned for this week?**<br>
 This week our team will meet to do the sprint retrospective.
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+Prepare for the next sprint, and prepare for the presentation of sprint 3.
+
+- **Are you facing any problem or issues?**<br>
+No problems arose, only not being able to present.
+
+- **What have you planned for this week?**<br>
+We shall carry out in both form and function the duty of the sprint retrospective of sprint 3.
