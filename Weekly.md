@@ -524,3 +524,13 @@ No problems arose, only not being able to present.
 
 - **What have you planned for this week?**<br>
 We shall carry out in both form and function the duty of the sprint retrospective of sprint 3.
+
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+Last week we were focused in the deliverable 3, although we still haven't presented our deliverable.
+
+- **Are you facing any problem or issues?**<br>
+No problems arose since the last weekly week.
+
+- **What have you planned for this week?**<br>
+This week our team will meet to do the sprint retrospective.
