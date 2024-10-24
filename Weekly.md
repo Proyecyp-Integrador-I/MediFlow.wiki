@@ -502,3 +502,15 @@ I had some problems with regular expressions, and Django views and database syst
 
 - **What have you planned for this week?**<br>
 Finish deliverable 3 and plan the next one.
+
+# Weekly Report - Week 13 (23/10/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week we were focused in the deliverable 3, although we still haven't presented our deliverable.
+
+- **Are you facing any problem or issues?**<br>
+No problems arose since the last weekly week.
+
+- **What have you planned for this week?**<br>
+This week our team will meet to do the sprint retrospective.
