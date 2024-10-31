@@ -534,3 +534,15 @@ No problems arose since the last weekly week.
 
 - **What have you planned for this week?**<br>
 This week our team will meet to do the sprint retrospective.
+
+# Weekly Report - Week 14 (30/10/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week we worked on the sprint retrospective.
+
+- **Are you facing any problem or issues?**<br>
+No problems since last week.
+
+- **What have you planned for this week?**<br>
+This week we will define our last sprint. We need to agree on which requirements we are going to work these last weeks.
