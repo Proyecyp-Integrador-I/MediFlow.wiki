@@ -3,7 +3,13 @@
 
 | **Requirement Identifier**       | **Requirement**        | **Developed (Yes/No)**                         |
 |--------------------|-----------------|-------------------------------------------------------|
-| R-1 | Integer         | description | Yes
+| R-1 | Integer         | description | Yes |
+| R-2 | Integer         | description | Yes |
+| R-3 | Integer         | description | Yes |
+| R-4 | Integer         | description | Yes |
+| R-5 | Integer         | description | Yes |
+| R-6 | Integer         | description | Yes |
+| R-7 | Integer         | description | Yes |
 
 
 # 2. Infographic
