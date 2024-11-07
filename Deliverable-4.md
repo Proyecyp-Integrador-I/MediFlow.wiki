@@ -1,10 +1,10 @@
 # 1. Project Requirements
 
 
-| **Requirement Identifier**       | **Type**        | **Description**                         |
+| **Requirement Identifier**       | **Requirement**        | **Developed (Yes/No)**                         |
 |--------------------|-----------------|-------------------------------------------------------|
-| id_ophthalmologist | Integer         | A consecutive number to identify each ophthalmologist |
-| name               | String          | Ophthalmologist's name                                |
+| RF-1 | Integer         | description | Yes
+|            |         |                       |
 
 
 # 2. Corporate Image
