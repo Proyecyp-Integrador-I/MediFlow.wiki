@@ -14,6 +14,7 @@
 | R-8 | Integer          | Yes |
 | R-7 | Integer          | Yes |
 | R-7 | Integer          | Yes |
+| R-7 | Integer          | Yes |
 
 
 # 2. Infographic
