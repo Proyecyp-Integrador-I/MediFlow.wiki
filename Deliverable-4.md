@@ -3,13 +3,15 @@
 
 | **Requirement Identifier**       | **Requirement**        | **Developed (Yes/No)**                         |
 |--------------------|-----------------|-------------------------------------------------------|
-| R-1 | Integer         | description | Yes |
-| R-2 | Integer         | description | Yes |
-| R-3 | Integer         | description | Yes |
-| R-4 | Integer         | description | Yes |
-| R-5 | Integer         | description | Yes |
-| R-6 | Integer         | description | Yes |
-| R-7 | Integer         | description | Yes |
+| R-1 | After the Ophthalmologist logs in The MediFlow System shall display medical exams that have not been analyzed in high quality image format.        | Yes |
+| R-2 | After the Ophthalmologist logs in The MediFlow System shall provide the ophthalmologist with the ability to write an analysis for each exam if the exam has not been analyzed, allowing the doctor to write observations on the exams. It must contain all features expected of a text editor such as bold, underline, etc.         | Yes |
+| R-3 | After the Ophthalmologist logs in The MediFlow System shall provide the ophthalmologist with the ability to create a PDF file of the analyzed exam containing both the exam and the doctor’s analysis. The PDF must be created in less than 2 seconds and conform to the design guidelines set out by the client (clinic).
+
+      | Yes |
+| R-4 | Integer        | Yes |
+| R-5 | Integer         | Yes |
+| R-6 | Integer          | Yes |
+| R-7 | Integer          | Yes |
 
 
 # 2. Infographic
