@@ -559,3 +559,13 @@ I have not faced any problems this week.
 
 - **What have you planned for this week?**<br>
 This week I will start doing my requirement for the final sprint.
+
+## Esteban Alvarez
+- **What work did I complete last week?**<br>
+We planned the last sprint and determined what requierements we would carry out.
+
+- **Are you facing any problem or issues?**<br>
+None.
+
+- **What have you planned for this week?**<br>
+I have started doing my requierement, working on the fourth deliverable and deploying the project on Google Cloud.
