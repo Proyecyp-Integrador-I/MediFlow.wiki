@@ -9,9 +9,7 @@
 | R-4 | If the Ophthalmologist marks an exam as analyzed, The MediFlow System should send an email to the patient containing the previously generated PDF, within 10 seconds of receiving confirmation from the user.     | Yes |
 | R-5 | The MediFlow System shall protect all emails that are sent to the patient with a password in a way that conforms to current Colombian regulations on personal medical data.       | Yes |
 | R-7 | The MediFlow System must allow the ophthalmologist to upload medical exams in PDF or image format to be read by the doctor in the time and effort expected of a traditional file upload (three steps).         | Yes |
-| R-8 |The MediFlow System should support user authentication that differentiates between roles with appropriate encryption.
-
-         | Yes |
+| R-8 |The MediFlow System should support user authentication that differentiates between roles with appropriate encryption. | Yes |
 | R-9 | The MediFlow System should support an admin user role that can create and delete new users.      | Yes |
 | R-10 | The MediFlow System shall provide the ophthalmologist with the ability to add patients to the examination list.          | Yes |
 | R-11 |  The MediFlow System could allow the ophthalmologist to download files in a PDF or docx format to be saved and sent or modified, with a message indicating the task was completed successfully.         | Yes |
