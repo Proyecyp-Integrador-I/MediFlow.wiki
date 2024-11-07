@@ -3,8 +3,7 @@
 
 | **Requirement Identifier**       | **Requirement**        | **Developed (Yes/No)**                         |
 |--------------------|-----------------|-------------------------------------------------------|
-| RF-1 | Integer         | description | Yes
-|            |         |                       |
+| R-1 | Integer         | description | Yes
 
 
 # 2. Infographic
