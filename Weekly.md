@@ -611,7 +611,7 @@ We will divide our tasks for the final sprint.
 
 ## Mateo Pineda
 - **What work did I complete last week?**<br>
-Last week we planned our final sprint. We had to add new requirements that were more in line with the atge of the process we're at.
+Last week we planned our final sprint. We had to add new requirements that were more in line with the stage of the process we're at.
 
 - **Are you facing any problem or issues?**<br>
 I have not faced any problems this week.
@@ -647,4 +647,16 @@ We planned the distribution for the last sprint.
 Not really. 
 
 - **What have you planned for this week?**<br>
-I will be in charge of creating the tutorial for using the website and working on deliverable 4. 
+I will be in charge of creating the tutorial for using the website and working on deliverable 4.
+
+# Weekly Report - Week 16 (13/11/2024)
+
+## Mateo Pineda
+- **What work did I complete last week?**<br>
+Last week I changed all the bootstrap code in our project and replaced it with css to have more control of the frontend.
+
+- **Are you facing any problem or issues?**<br>
+I am struggling with the frontend because it's new to me, but I have successfully changed all the frontend code.
+
+- **What have you planned for this week?**<br>
+This week I will test the app with some users and apply their feedback.
