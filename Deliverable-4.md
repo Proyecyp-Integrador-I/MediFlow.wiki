@@ -17,7 +17,7 @@
 | R-13 | The MediFlow System should display usage analytics in the interface in an organized and intuitive manner that clearly shows all relevant information at a glance.       | Yes |
 | R-14 | The MediFlow System could be able to send and receive files from the clinic's server containing patient exams so that it has more direct access to the exams and processes that are done there. It should have an uptime of 80%.       | No |
 | R-16 | The MediFlow System won't be able to receive raw data from the examination device on each patient’s exam that is used for this specific exam (OCT) due to the difficulty in accessing that information.         | No |
-| R-17 | The MediFlow System could display exam transcription in an intuitive format to be checked by the doctor and sent to the patient with all the correct information and interpretation of the exam.        |  |
+| R-17 | The MediFlow System could display exam transcription in an intuitive format to be checked by the doctor and sent to the patient with all the correct information and interpretation of the exam.        | Yes |
 | R-18 | The MediFlow System could carry out OCR (Optical Character Recognition) on a PDF file to allow the exam to be transcribed with all the correct information and interpretation of the exam.        | Yes |
 | R-19 | The MediFlow System could store labeled data on exams to train an artificial intelligence system, ensuring the data is relevant and correct.        | Yes |
 | R-20 | The MediFlow System won't automatically analyze exams with AI to a high accuracy. (It is not likely due to the difficulty of this and the extent of the project.)        | No |
@@ -189,6 +189,4 @@ https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
 
 # 5. Future Work
 
-# 6. Repository
-
-# 7. Video
+# 6. Video
