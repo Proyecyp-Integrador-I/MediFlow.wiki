@@ -33,19 +33,19 @@
 ![Add a subheading](https://github.com/user-attachments/assets/e34667e2-cc02-4799-973a-30ddf535d73a)
 https://www.canva.com/design/DAGPQE_6iOI/mgeHkWq_kYnUOvQMxEIs5w/edit?utm_content=DAGPQE_6iOI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
-**Changes:** .
+**Changes:** No changes made since last deliverable.
 
 ## 3.2 Component Diagram
 ![Untitled](https://github.com/user-attachments/assets/b66ecbd0-abcd-4b67-8e3e-ae495721de1e)
 https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
 
-**Changes:** .
+**Changes:** No changes made since last deliverable.
 
 ## 3.3 Data Model
 ### Model
 ![image (2)](https://github.com/user-attachments/assets/b217f3e4-762a-4443-a0d6-b4e813dcb9bf)
 
-**Changes:** .
+**Changes:** No changes made since last deliverable.
 
 ### Data Dictionary
 
