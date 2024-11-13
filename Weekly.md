@@ -597,6 +597,16 @@ None.
 - **What have you planned for this week?**<br>
 We will define our tasks for the final sprint. 
 
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+We did the sprint retrospective. 
+
+- **Are you facing any problem or issues?**<br>
+Non.
+
+- **What have you planned for this week?**<br>
+We will divide our tasks for the final sprint.  
+
 # Weekly Report - Week 15 (06/11/2024)
 
 ## Mateo Pineda
