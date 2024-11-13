@@ -177,12 +177,13 @@ https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
 | Interface is not intuitive and feature names are very confusing   | Change the names to be more understandable and include an about page with tutorial | Yes |
 | Change logout to display under the user's name | Change the UI | Yes|
 | The hamburger menu is too small / not intuitive | We got rid of the hamburguer menu and now the menu is a whole pannel | Yes |
+| Make the logo bigger | Change the logo size | No (we think the size is good as it is) |
 | Make the actions that a user can perform more intuitive | We overhauled the menu, it now contains icons for a better UX | Yes |
 | In the patient visualization the user should be able to see if an exam is already analyzed | Add a new column to the table with this variable | Yes |
 | Change the name of the button "View PDF" to "Analyze" | Change the button's name | Yes |
 | There is a module that says create user and one that says add ophthalmologist. Both modules do the same thing: creates an ophthalmologist | We got rid of the extra module of create user | Yes |
 | Ophthalmologist users should be able to edit a patient's information | Add the option to edit patients as an ophthalmologist | Yes |
-| The "Donload Analyzed Exam" button should only be available when the exam is already analyzed | Disable the button for exams that have not been analyzed | Yes |
+| The "Download Analyzed Exam" button should only be available when the exam is already analyzed | Disable the button for exams that have not been analyzed | Yes |
 
 
 
