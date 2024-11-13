@@ -548,6 +548,16 @@ No problems since last week.
 This week we will define our last sprint. We need to agree on which requirements we are going to work these last weeks.
 
 
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+Last week we worked on the sprint retrospective.
+
+- **Are you facing any problem or issues?**<br>
+I don't face any problem.
+
+- **What have you planned for this week?**<br>
+This week we will define our last sprint.
+
 # Weekly Report - Week 15 (06/11/2024)
 
 ## Mateo Pineda
@@ -569,3 +579,13 @@ None.
 
 - **What have you planned for this week?**<br>
 I have started doing my requierement, working on the fourth deliverable and deploying the project on Google Cloud.
+
+## Juan José Jara Calle
+- **What work did I complete last week?**<br>
+We finished the sprint distribution
+
+- **Are you facing any problem or issues?**<br>
+I don't face any problem.
+
+- **What have you planned for this week?**<br>
+This week I will do my requirement for the final sprint.
