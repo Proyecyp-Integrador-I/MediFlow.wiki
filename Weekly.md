@@ -471,6 +471,16 @@ None.
 - **What have you planned for this week?**<br>
 I will start planning for how to implement the text extraction.
 
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+We assigned the tasks for the next srpint. 
+
+- **Are you facing any problem or issues?**<br>
+Not really.
+
+- **What have you planned for this week?**<br>
+I will start working on my assigned requirement. 
+
 # Weekly Report - Week 12 (16/10/2024)
 
 ## Mateo Pineda
@@ -502,6 +512,16 @@ I had some problems with regular expressions, and Django views and database syst
 
 - **What have you planned for this week?**<br>
 Finish deliverable 3 and plan the next one.
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+I worked on implementing the search functionality. 
+
+- **Are you facing any problem or issues?**<br>
+I was having problems with a function, but my teammates helped me. 
+
+- **What have you planned for this week?**<br>
+I will work on the deliverable 3. 
 
 # Weekly Report - Week 13 (23/10/2024)
 
@@ -535,6 +555,16 @@ No problems arose since the last weekly week.
 - **What have you planned for this week?**<br>
 This week our team will meet to do the sprint retrospective.
 
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+Finish deliverable 3 and prepare for the presentation. 
+
+- **Are you facing any problem or issues?**<br>
+No. 
+
+- **What have you planned for this week?**<br>
+We will plan for the sprint retrospective. 
+
 # Weekly Report - Week 14 (30/10/2024)
 
 ## Mateo Pineda
@@ -547,7 +577,6 @@ No problems since last week.
 - **What have you planned for this week?**<br>
 This week we will define our last sprint. We need to agree on which requirements we are going to work these last weeks.
 
-
 ## Juan José Jara Calle
 - **What work did I complete last week?**<br>
 Last week we worked on the sprint retrospective.
@@ -557,6 +586,16 @@ I don't face any problem.
 
 - **What have you planned for this week?**<br>
 This week we will define our last sprint.
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+We did the sprint retrospective. 
+
+- **Are you facing any problem or issues?**<br>
+None.
+
+- **What have you planned for this week?**<br>
+We will define our tasks for the final sprint. 
 
 # Weekly Report - Week 15 (06/11/2024)
 
@@ -589,3 +628,13 @@ I don't face any problem.
 
 - **What have you planned for this week?**<br>
 This week I will do my requirement for the final sprint.
+
+## Sara Zuluaga Trujillo
+- **What work did I complete last week?**<br>
+We planned the distribution for the last sprint. 
+
+- **Are you facing any problem or issues?**<br>
+Not really. 
+
+- **What have you planned for this week?**<br>
+I will be in charge of creating the tutorial for using the website and working on deliverable 4. 
