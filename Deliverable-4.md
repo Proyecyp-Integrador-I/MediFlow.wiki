@@ -192,4 +192,17 @@ https://online.visual-paradigm.com/share/book/untitled-1vydtcermr
 
 # 5. Future Work
 
+We have managed to create a minimum viable product that provides the user with a more streamlined examination experience, that saves them both time and energy. Even so, we find that there are many things lacking from our current approach, and many ways that it can be improved.
+
+The system is currently only able to adequately process a limited amount of formats for the exams, and while they constitute the majority of exams analyzed, there are other formats that could be processed for similar efficiency gains. Additionally, the information that is extracted is currently being underutilized, and we envision being able to further integrate the data extracted into the program to enable a more seamless and efficient experience. 
+
+We also consider very promising the ability to make use of the data extracted to automatically help diagnose the patient or alert the doctor about abormalities using either deterministic methods or artificial intelligence systems.
+
+Another possible future direction, is ensuring that the system can conform to many different clients and specifications, as currently there is no functionality to implement the product for each clinic, and many things are set in stone for a specific client.
+
+After solving these issues, there is the possibility of adapting the system to help other kinds of doctors analyze other types of exams.
+
+Finally, we consider that more care needs to be taken in the cybersecurity and infrastructure sides of the project, providing the appropiate measures of protection such as HTTPS, as well as ensuring that there is the necessary infrastructure to succesfully grow the number of users and process the data generated.
+
+
 # 6. Video
