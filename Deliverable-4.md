@@ -28,6 +28,8 @@
 
 # 2. Infographic
 
+https://www.canva.com/design/DAGWZxcjwDk/dKq954P6660AhTC2xVfFAQ/edit?utm_content=DAGWZxcjwDk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
 # 3. System Design
 ## 3.1 Deployment Diagram
 ![Add a subheading](https://github.com/user-attachments/assets/e34667e2-cc02-4799-973a-30ddf535d73a)
