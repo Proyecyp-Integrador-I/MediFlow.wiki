@@ -627,7 +627,7 @@ We planned the last sprint and determined what requierements we would carry out.
 None.
 
 - **What have you planned for this week?**<br>
-I have started doing my requierement, working on the fourth deliverable and deploying the project on Google Cloud.
+I have started doing my requirement, working on the fourth deliverable and deploying the project on Google Cloud.
 
 ## Juan José Jara Calle
 - **What work did I complete last week?**<br>
@@ -660,3 +660,13 @@ I am struggling with the frontend because it's new to me, but I have successfull
 
 - **What have you planned for this week?**<br>
 This week I will test the app with some users and apply their feedback.
+
+## Esteban Alvarez Zuluaga
+- **What work did I complete last week?**<br>
+I finished my requirement, and worked on the template. I helped in putting all requirements in a single branch.
+
+- **Are you facing any problem or issues?**<br>
+I had some issues with certain edge cases in my requirement, but otherwise none.
+
+- **What have you planned for this week?**<br>
+Present the project, and plan for future improvement.
