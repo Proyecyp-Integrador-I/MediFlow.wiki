@@ -27,6 +27,7 @@
 
 
 # 2. Infographic
+![Turquoise Green Illustrative Travel Recommendation Tips Infographic](https://github.com/user-attachments/assets/4d8055b7-517e-458d-a7ba-5c466f9ca8e7)
 
 https://www.canva.com/design/DAGWZxcjwDk/dKq954P6660AhTC2xVfFAQ/edit?utm_content=DAGWZxcjwDk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
